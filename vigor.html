@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vigor // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 20s-7-4.6-9.5-9.2C1 7.8 2.4 4.8 5.3 4.1 7.4 3.6 9.6 4.6 12 7.4c2.4-2.8 4.6-3.8 6.7-3.3 2.9.7 4.3 3.7 2.8 6.7C19 15.4 12 20 12 20Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>VIGOR</h1>
+    <p class="lede">Two jobs: how much health you actually have, and how fast it comes back when nobody's hitting you. Both scale off the same stat, and both reward getting to 15 more than anything that comes after it.</p>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> the Health Recovery Bonus curve is fully verified from 0-84 — every tier sums exactly to its stated milestone. The tail end (84-100) is the wiki's own approximation rather than a confirmed table, and it's marked as such on the chart below.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Vigor does two things at once. It's the larger half of your Base Health Rating — the number that ultimately becomes your max HP — and it directly sets your Health Recovery Bonus, the rate you heal at while resting. Like Strength, that second number follows a steep, non-linear curve, not a flat one.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Base Health Rating = <strong>Strength × 0.25 + Vigor × 0.75</strong> — Vigor does 3x the work Strength does for your health pool.</li>
+          <li>Health Recovery Bonus starts at <strong>-55%</strong> at 0 Vigor and doesn't reach 0% until 15.</li>
+          <li>Resting regen only — Health Recovery Bonus has <strong>no effect on bandages</strong>, which heal at a flat rate regardless of Vigor.</li>
+          <li>The curve keeps climbing well past 100%, reportedly capping somewhere around <strong>+250%</strong> near 100 Vigor.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Points 0→15 climb out of a regen penalty — same shape as Strength's curve, same breakpoint number.</li>
+          <li>Points 15→25 are the best stretch on the entire curve: <strong>+7% per point</strong>.</li>
+          <li>Points 25→35 stay strong at +5% per point.</li>
+          <li>Past 35, gains settle to +2% per point or less — real, but no longer explosive.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>HEALTH RECOVERY BONUS</span>
+  </div>
+
+  <!-- ═══════════ CHART: HEALTH RECOVERY BONUS CURVE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE HEALTH RECOVERY BONUS CURVE</h3>
+    <p class="build-desc">Same shape as Strength's curve — a penalty at low values, a breakeven point, then a payoff. The scale is bigger here: this climbs past +200%, not +50%. Values past 84 are the wiki's own estimate rather than a confirmed table, so that last stretch is shown as a projection, not a fact.</p>
+    <div class="confidence-badge conf-low inline">
+      <span class="conf-pct">40% CONFIDENT (84-100 ONLY)</span>
+      <span class="conf-why"><strong>Why:</strong> this stretch is shown as a dashed projection toward the wiki's own "~250%" estimate — not a confirmed data point like the solid portion of the curve.</span>
+    </div>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="226.3" x2="680" y2="226.3"/>
+        <line class="grid-line" x1="60" y1="164.4" x2="680" y2="164.4"/>
+        <line class="grid-line" x1="60" y1="102.5" x2="680" y2="102.5"/>
+        <line class="grid-line" x1="60" y1="40.6"  x2="680" y2="40.6"/>
+        <line class="axis-line" x1="60" y1="288.1" x2="680" y2="288.1" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="350"/>
+        <line class="axis-line" x1="60" y1="350" x2="680" y2="350"/>
+        <!-- y labels -->
+        <text x="52" y="354" text-anchor="end">-60%</text>
+        <text x="52" y="292.1" text-anchor="end">0%</text>
+        <text x="52" y="230.3" text-anchor="end">+60%</text>
+        <text x="52" y="168.4" text-anchor="end">+120%</text>
+        <text x="52" y="106.5" text-anchor="end">+180%</text>
+        <text x="52" y="44.6"  text-anchor="end">+240%</text>
+        <!-- x labels -->
+        <text x="60"  y="370" text-anchor="middle">0</text>
+        <text x="215" y="370" text-anchor="middle">25</text>
+        <text x="370" y="370" text-anchor="middle">50</text>
+        <text x="525" y="370" text-anchor="middle">75</text>
+        <text x="680" y="370" text-anchor="middle">100</text>
+        <text x="370" y="395" text-anchor="middle" style="letter-spacing:2px;">VIGOR</text>
+
+        <!-- breakeven marker at VIG 15 -->
+        <line x1="153" y1="288.1" x2="153" y2="350" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- verified curve: (0,-55) (5,-30) (15,0) (25,70) (35,120) (84,218) -->
+        <polyline class="series-line" points="60,344.8 91,319.1 153,288.1 215,215.9 277,164.4 580.8,63.3" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="344.8" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="91" cy="319.1" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="288.1" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="215" cy="215.9" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="277" cy="164.4" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="580.8" cy="63.3" r="4" fill="var(--torch)"/>
+
+        <!-- projected tail: 84 -> ~100, approximate -->
+        <line x1="580.8" y1="63.3" x2="680" y2="30.3" stroke="var(--torch)" stroke-width="2.5" stroke-dasharray="5 4"/>
+        <circle cx="680" cy="30.3" r="5" fill="var(--stone-850)" stroke="var(--torch)" stroke-width="2" stroke-dasharray="2 2"/>
+
+        <text x="64" y="336" fill="var(--torch)">-55%</text>
+        <text x="590" y="55" fill="var(--torch)">+218%</text>
+        <text x="600" y="22" fill="var(--parchment-d)" font-style="italic">~250%?</text>
+        <text x="158" y="278" fill="var(--parchment)">0% at VIG 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-55% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">~250% by 100.</span>
+      <span>The 15→25 stretch alone is worth +70% — the single best 10-point return of any stat on the sheet.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Vigor — these are the classes already built to soak up hits and keep fighting through them.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt="Barbarian">
+        <div class="top-class-name">BARBARIAN</div>
+        <div class="top-class-stat">BASE VIG 25</div>
+        <p class="top-class-note">Already the highest-Strength class too — Barbarian's entire kit assumes you can tank hits and out-sustain the fight, not avoid it.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt="Fighter">
+        <div class="top-class-name">FIGHTER</div>
+        <div class="top-class-stat">BASE VIG 15</div>
+        <p class="top-class-note">Flat 15 across the board again — exactly enough to clear the regen penalty with zero investment at all.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt="Warlock">
+        <div class="top-class-name">WARLOCK</div>
+        <div class="top-class-stat">BASE VIG 14</div>
+        <p class="top-class-note">One point shy of Fighter, which is unusual for a caster — Warlock's kit leans on staying in the fight longer than other spellcasters can afford to.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">25</span></div>
+        <div class="rank-row"><span class="rank-num">2</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">14</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">7</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">10</span></div>
+        <div class="rank-row"><span class="rank-num">7</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">10</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">7</span></div>
+        <div class="rank-row"><span class="rank-num">10</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">6</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">Vigor is arguably the least optional stat on the sheet, because it's doing double duty — it's most of your health pool <em>and</em> your out-of-combat sustain. The 0→15 stretch matters for the same reason it does with Strength: below that, you're actively worse off, not just under-optimized. Past 15, the 15→35 range is genuinely one of the best point-for-point investments in the game — and unlike Strength, there's no point where it stops being useful. More Vigor just keeps meaning more health and faster recovery, all the way up. If you only fix one stat on a squishy build, make it this one.</p>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Vigor" target="_blank" rel="noopener">Vigor</a>, <a href="https://darkanddarker.wiki.spellsandguns.com/Health" target="_blank" rel="noopener">Health</a>, and <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats</a> pages, plus individual class pages. The scaling above 84 Vigor is the wiki's own approximation rather than a confirmed table — treat the tail end of the curve as directional, not exact.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

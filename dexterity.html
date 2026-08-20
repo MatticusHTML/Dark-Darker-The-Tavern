@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dexterity // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="7.5" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="12" cy="12" r="1.3" fill="currentColor"/>
+        <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>DEXTERITY</h1>
+    <p class="lede">The stat that was doing most of the work on the Agility page without getting credit for it. Here's the rest of the story — plus the one system that's entirely its own.</p>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">87% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> the Item Equip Speed curve was built from two independent sources that decomposed to an identical result once combined — the strongest cross-validation of any page on the site. The Interaction Speed weight split checked out against an independent source too, but the wiki itself flags that formula as recently changed and "pending confirmation" — full detail on the <a href="resourcefulness.html">Resourcefulness page</a>, where Interaction Speed is the primary topic.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Dexterity runs three separate systems, and it's the dominant stat in two of them. It's the majority partner (75%) in Action Speed alongside Agility — already covered on that page. It's the <em>sole</em> source of Item Equip Speed, a completely separate mechanic with its own curve. And it's a minority partner (25%) in Interaction Speed, where Resourcefulness does most of the work — the exact reverse of its Action Speed role.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Action Speed Rating = Agility × 0.25 + <strong>Dexterity × 0.75</strong> — full curve is on the Agility page.</li>
+          <li>Item Equip Speed is entirely separate, and entirely Dexterity's — no other stat touches it.</li>
+          <li>Interaction Speed Rating = <strong>Dexterity × 0.25</strong> + Resourcefulness × 0.75 — here Dexterity is the minority partner.</li>
+          <li>Bards get one more: Manual Dexterity governs instrument play speed, -15% to +50%, and nothing else uses it.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Item Equip Speed starts deep negative: <strong>-95%</strong> at 0 Dexterity — nearly twice as slow as baseline just to put on armor.</li>
+          <li>2→15 is the recovery stretch: +7% per point, the fastest climb on the curve.</li>
+          <li>15→35 stays strong at +5% per point, crossing 100% (double speed) by 35.</li>
+          <li>Past 35 it keeps climbing all the way to <strong>+200%</strong> at 100 — unlike every stat covered so far, this one never stops paying off.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ THREE SYSTEMS AT A GLANCE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE THREE SYSTEMS AT A GLANCE</h3>
+    <p class="build-desc">Dexterity's role flips depending on which speed system you're looking at — dominant in one, minority partner in the other.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>ACTION SPEED RATING</h4>
+        <div class="bar-chart">
+          <div class="bar-row t-uncommon">
+            <span class="bar-label">Agility</span>
+            <div class="bar-track"><div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:25%"></div></div><span class="bar-value">25%</span></div></div>
+          </div>
+          <div class="bar-row t-uncommon">
+            <span class="bar-label">Dexterity</span>
+            <div class="bar-track"><div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:75%"></div></div><span class="bar-value">75%</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="build-block">
+        <h4>INTERACTION SPEED RATING</h4>
+        <div class="bar-chart">
+          <div class="bar-row t-uncommon">
+            <span class="bar-label">Dexterity</span>
+            <div class="bar-track"><div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:25%"></div></div><span class="bar-value">25%</span></div></div>
+          </div>
+          <div class="bar-row t-uncommon">
+            <span class="bar-label">Resourceful.</span>
+            <div class="bar-track"><div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:75%"></div></div><span class="bar-value">75%</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>ITEM EQUIP SPEED</span>
+  </div>
+
+  <!-- ═══════════ CHART: ITEM EQUIP SPEED CURVE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE ITEM EQUIP SPEED CURVE</h3>
+    <p class="build-desc">This one's Dexterity-exclusive — armor, ranged weapons, and throwables/light sources all equip at this rate, and nothing but Dexterity moves it. Biggest range of any stat covered so far: from nearly half-speed to triple-speed.</p>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="340" x2="680" y2="340"/>
+        <line class="grid-line" x1="60" y1="140" x2="680" y2="140"/>
+        <line class="grid-line" x1="60" y1="40"  x2="680" y2="40"/>
+        <line class="axis-line" x1="60" y1="240" x2="680" y2="240" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="360"/>
+        <line class="axis-line" x1="60" y1="360" x2="680" y2="360"/>
+        <!-- y labels -->
+        <text x="52" y="344" text-anchor="end">-100%</text>
+        <text x="52" y="244" text-anchor="end">0%</text>
+        <text x="52" y="144" text-anchor="end">+100%</text>
+        <text x="52" y="44"  text-anchor="end">+200%</text>
+        <!-- x labels -->
+        <text x="60"  y="380" text-anchor="middle">0</text>
+        <text x="153" y="380" text-anchor="middle">15</text>
+        <text x="370" y="380" text-anchor="middle">50</text>
+        <text x="680" y="380" text-anchor="middle">100</text>
+        <text x="370" y="395" text-anchor="middle" style="letter-spacing:2px;">DEXTERITY</text>
+
+        <!-- breakeven marker at DEX 15 -->
+        <line x1="153" y1="240" x2="153" y2="360" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- verified curve: (0,-95) (2,-91) (15,0) (35,100) (70,170) (100,200) -->
+        <polyline class="series-line" points="60,335 72.4,331 153,240 277,140 494,70 680,40" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="335" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="72.4" cy="331" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="240" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="277" cy="140" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="494" cy="70" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="40" r="4" fill="var(--torch)"/>
+
+        <text x="64" y="327" fill="var(--torch)">-95%</text>
+        <text x="620" y="32" fill="var(--torch)">+200%</text>
+        <text x="158" y="230" fill="var(--parchment)">0% at DEX 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-95% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">+200% at 100.</span>
+      <span>A 200-point swing — the widest range of any stat on the sheet.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Dexterity — and the top of this list is crowded. Two genuine ties stacked back to back, shown honestly rather than forcing a fake order.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1 (TIE)</span>
+        <div class="top-class-tie">
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt="Rogue">
+            <div class="top-class-name">ROGUE</div>
+          </div>
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt="Bard">
+            <div class="top-class-name">BARD</div>
+          </div>
+        </div>
+        <div class="top-class-stat">BASE DEX 20</div>
+        <p class="top-class-note">The two highest Dexterity scores in the game. Rogue needs it to equip weapons and act before anyone reacts; Bard needs the same, on top of playing an instrument fast enough for the buff to matter.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2 (TIE)</span>
+        <div class="top-class-tie">
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt="Sorcerer">
+            <div class="top-class-name">SORCERER</div>
+          </div>
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt="Ranger">
+            <div class="top-class-name">RANGER</div>
+          </div>
+        </div>
+        <div class="top-class-stat">BASE DEX 18</div>
+        <p class="top-class-note">Both classes whose entire plan depends on getting a spell or an arrow off a half-second before the other side does.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt="Wizard">
+        <div class="top-class-name">WIZARD</div>
+        <div class="top-class-stat">BASE DEX 17</div>
+        <p class="top-class-note">The slowest-moving class in the game by Agility, but still invests heavily here — casting fast is the one kind of speed Wizard can't survive without.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">20</span></div>
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">20</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">18</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">18</span></div>
+        <div class="rank-row"><span class="rank-num">5</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">17</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">14</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">12</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">Dexterity is the stat doing the most invisible work on your character. It's not the headline of any single system — it's the majority shareholder in one, the sole owner of another, and a quiet minority stake in a third. If you only ever look at Agility's page and assume that covers "speed," you're missing the system with the widest swing on the entire sheet: Item Equip Speed can nearly triple your baseline, and it belongs to Dexterity alone. Practically: if a build feels sluggish to equip gear or swap weapons, that's a Dexterity problem, not an Agility one — no amount of movement speed fixes slow hands.</p>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Dexterity" target="_blank" rel="noopener">Dexterity</a> and <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats</a> pages, plus individual class pages. The Item Equip Speed curve was cross-checked against two independent sources that decomposed to an identical result — high confidence on this one. Patches reshuffle these numbers regularly; the wiki links are the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

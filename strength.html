@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strength // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 9v6M18 9v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M3 10v4M21 10v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M6 12h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>STRENGTH</h1>
+    <p class="lede">The most straightforward stat on the sheet — until you realize the first 15 points matter more than the next 85 combined.</p>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">90% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> the Physical Power Bonus curve is fully verified — every tier sums exactly to the stated endpoints. The ranged-weapon mechanic was independently confirmed via two separate wiki pages after we found and rejected a conflicting forum claim. This is one of the most solidly sourced pages on the site.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Strength converts to Physical Power on a flat 1:1 basis, and Physical Power is what actually determines your damage bonus on physical weapons and abilities. The catch: that conversion is not linear. Below 15 Physical Power, you're not just getting a small bonus — you're actively working out of a damage penalty.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Strength → Physical Power is a flat <strong>1:1</strong> conversion.</li>
+          <li>Below 15 Physical Power, your bonus is <strong>negative</strong> — you deal less than baseline.</li>
+          <li>The bonus caps at <strong>+50%</strong> at 100 Physical Power. That's the ceiling.</li>
+          <li>Strength also feeds Base Health at 0.25/point — Vigor does the same job 3x more efficiently.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Points 0→15 pull you out of a damage penalty — the highest-value stretch on the whole curve.</li>
+          <li>Points 15→50 are worth a flat +1% each — the long, unremarkable middle.</li>
+          <li>Points 50→100 are worth half that or less — diminishing returns in full effect.</li>
+          <li>There's no hard cap past 100 — it just stops being worth prioritizing over anything else.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>PHYSICAL POWER BONUS</span>
+  </div>
+
+  <!-- ═══════════ CHART: PHYSICAL POWER BONUS CURVE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE PHYSICAL POWER BONUS CURVE</h3>
+    <p class="build-desc">Every point of Strength becomes Physical Power 1:1 — this is what that Physical Power is actually worth in damage bonus, point by point. Watch where it crosses zero.</p>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="234.6" x2="680" y2="234.6"/>
+        <line class="grid-line" x1="60" y1="43.8" x2="680" y2="43.8"/>
+        <line class="axis-line" x1="60" y1="139.2" x2="680" y2="139.2" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="330"/>
+        <line class="axis-line" x1="60" y1="330" x2="680" y2="330"/>
+        <!-- y labels -->
+        <text x="52" y="334" text-anchor="end">-80%</text>
+        <text x="52" y="238.6" text-anchor="end">-40%</text>
+        <text x="52" y="143.2" text-anchor="end">0%</text>
+        <text x="52" y="47.8" text-anchor="end">+40%</text>
+        <!-- x labels -->
+        <text x="60"  y="350" text-anchor="middle">0</text>
+        <text x="153" y="350" text-anchor="middle">15</text>
+        <text x="370" y="350" text-anchor="middle">50</text>
+        <text x="680" y="350" text-anchor="middle">100</text>
+        <text x="370" y="375" text-anchor="middle" style="letter-spacing:2px;">STRENGTH (= PHYSICAL POWER)</text>
+
+        <!-- breakeven marker at STR 15 -->
+        <line x1="153" y1="139.2" x2="153" y2="330" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- curve: (0,-80) (5,-30) (7,-20) (11,-8) (15,0) (50,35) (60,40) (100,50) -->
+        <polyline class="series-line" points="60,330 91,210.8 103.4,186.9 128.2,158.3 153,139.2 370,55.8 432,43.9 680,20" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="330" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="91" cy="210.8" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="103.4" cy="186.9" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="128.2" cy="158.3" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="139.2" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="370" cy="55.8" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="432" cy="43.9" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="20" r="4" fill="var(--torch)"/>
+
+        <text x="64" y="322" fill="var(--torch)">-80%</text>
+        <text x="620" y="32" fill="var(--torch)">+50%</text>
+        <text x="158" y="128" fill="var(--parchment)">0% at STR 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-80% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">+50% at 100.</span>
+      <span>Everything before 15 is mandatory. Everything after it is optimization.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ RANGED WEAPONS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>DOES THIS APPLY TO RANGED WEAPONS?</h3>
+    <p class="build-desc">Yes — the exact same curve, no exceptions. Physical Power Bonus is defined as a multiplier on "physical damage dealing weapons, utility items, and abilities," and the damage formula treats bows and crossbows identically to melee weapons. Dexterity and Agility control how fast you nock and fire a shot; they have no effect on how hard it hits. That's Strength's job alone, regardless of what's dealing the damage.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>WHAT THIS MEANS IN PRACTICE</h4>
+        <ul>
+          <li>An 18 Strength character sits at <strong>+3% Physical Power Bonus</strong> — 3 points past the breakeven at 15.</li>
+          <li>A bow-focused build that dumps Strength for pure Dexterity/Agility can end up <strong>below</strong> 15 Physical Power — every arrow individually weaker, independent of how accurately or quickly it's fired.</li>
+          <li>Accuracy/attack speed and damage-per-hit are two separate systems. Maxing one doesn't cover for neglecting the other.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>TWO MORE THINGS THAT ONLY AFFECT RANGED</h4>
+        <ul>
+          <li><strong>Projectile falloff</strong> — arrows and bolts lose damage over airtime (e.g. a Recurve Bow drops to 0.7x damage past 0.5 seconds in flight).</li>
+          <li><strong>Projectile Damage Reduction</strong> — a defensive stat from plate armor that specifically weakens incoming ranged damage, on top of normal armor rating.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Strength — these are the classes already built to take advantage of it, straight out of character creation.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt="Barbarian">
+        <div class="top-class-name">BARBARIAN</div>
+        <div class="top-class-stat">BASE STR 20</div>
+        <p class="top-class-note">Highest base Strength in the game, and it's their whole identity — close-range damage and durability built around it from level one.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt="Fighter">
+        <div class="top-class-name">FIGHTER</div>
+        <div class="top-class-stat">BASE STR 15</div>
+        <p class="top-class-note">Every attribute sits at a flat 15, so Fighter has no wrong stat to invest in — Strength is just as good a bet as anything else on their sheet.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt="Bard">
+        <div class="top-class-name">BARD</div>
+        <div class="top-class-stat">BASE STR 13</div>
+        <p class="top-class-note">Not the build most people expect, but Bard's base Strength quietly edges out Ranger and Druid — enough to make melee instruments a real option, not just a backup.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">20</span></div>
+        <div class="rank-row"><span class="rank-num">2</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">11</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">11</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">10</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">9</span></div>
+        <div class="rank-row"><span class="rank-num">10</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">6</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">If you're playing anything with a weapon in its main hand, the first 15 points of Strength aren't really a build choice — they're a tax you pay to stop being punished for having too little. Past that, it's a genuinely optional stat: +1% per point through the middle stretch is fine but unremarkable, and the last 50 points barely move the needle. Barbarian and Fighter get to skip the debate entirely since it's already baked into their sheet; everyone else should treat Strength as "get to 15, then decide" rather than a stat worth chasing to the cap.</p>
+  </div>
+
+  <p class="class-note">Base stats sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Strength" target="_blank" rel="noopener">Strength page</a> and individual class pages (Barbarian, Fighter, Bard, and others). Scaling formulas get touched during balance passes — if the curve above feels off, the wiki link is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

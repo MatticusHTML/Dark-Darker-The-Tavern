@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agility // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>AGILITY</h1>
+    <p class="lede">The "fast" stat — except only a quarter of what actually makes your weapon faster comes from it. The other three-quarters belong to a stat we haven't covered yet.</p>
+  </section>
+
+  <div class="confidence-badge conf-med">
+    <span class="conf-pct">75% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> the Action Speed Rating curve is fully verified — every tier sums exactly to its stated endpoint. The Move Speed section deliberately excludes a precise curve: our first source failed an internal consistency check (its tiers didn't sum to the stated cap), and we couldn't find a verified replacement.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Agility governs two separate things, and it only fully owns one of them. It's the sole source of Move Speed — how fast you physically run. But for Action Speed — how fast you swing, reload, and interact — Agility is a minority partner. Dexterity does most of that work.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Base Move Speed is <strong>300</strong> (100%). Agility hard-caps it at <strong>330</strong> — a maximum of <strong>+10%</strong>, full stop.</li>
+          <li>Action Speed Rating = <strong>Agility × 0.25 + Dexterity × 0.75</strong>. Dexterity is worth 3x as much per point.</li>
+          <li>Moving backward (60%), crouching (65%), and walking (65%) apply flat penalties Agility can't buy you out of.</li>
+          <li>The exact point-by-point Move Speed breakpoints aren't reliably documented — what's confirmed is the floor, the +10% ceiling, and that it's a curve, not a flat line.</li>
+        </ul>
+        <div class="confidence-badge conf-low inline">
+          <span class="conf-pct">50% CONFIDENT (MOVE SPEED SHAPE)</span>
+          <span class="conf-why"><strong>Why:</strong> only the baseline (300) and cap (330) are confirmed. The curve's shape between them is not.</span>
+        </div>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Action Speed Rating 0→15 climbs out of a penalty — same breakeven pattern as every stat so far.</li>
+          <li>Rating 15→33 is the best stretch: +1.25% per point.</li>
+          <li>Rating 49→100 flattens hard to +0.5% per point — a long, slow back half.</li>
+          <li>Because Agility is only 25% of Rating, reaching any of these breakpoints through Agility alone takes <strong>3x the points</strong> Dexterity would need.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>ACTION SPEED RATING</span>
+  </div>
+
+  <!-- ═══════════ WEIGHT COMPARISON ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHO ACTUALLY CONTROLS ACTION SPEED</h3>
+    <p class="build-desc">Before the curve itself — this is the split that curve is built on. Agility and Dexterity both feed the same Action Speed Rating, but not evenly.</p>
+    <div class="bar-chart">
+      <div class="bar-row t-uncommon">
+        <span class="bar-label">Agility</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:25%"></div></div><span class="bar-value">25% WEIGHT</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-uncommon">
+        <span class="bar-label">Dexterity</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:75%"></div></div><span class="bar-value">75% WEIGHT</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ CHART: ACTION SPEED RATING CURVE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE ACTION SPEED RATING CURVE</h3>
+    <p class="build-desc">This axis is Action Speed <em>Rating</em> — the blended number from the bars above, not raw Agility. A point of Agility only nudges you a quarter of the way along this line; a point of Dexterity moves you three times as far.</p>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="273.6" x2="680" y2="273.6"/>
+        <line class="grid-line" x1="60" y1="160.9" x2="680" y2="160.9"/>
+        <line class="grid-line" x1="60" y1="104.5" x2="680" y2="104.5"/>
+        <line class="grid-line" x1="60" y1="48.2"  x2="680" y2="48.2"/>
+        <line class="axis-line" x1="60" y1="217.3" x2="680" y2="217.3" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="330"/>
+        <line class="axis-line" x1="60" y1="330" x2="680" y2="330"/>
+        <!-- y labels -->
+        <text x="52" y="334" text-anchor="end">-40%</text>
+        <text x="52" y="277.6" text-anchor="end">-20%</text>
+        <text x="52" y="221.3" text-anchor="end">0%</text>
+        <text x="52" y="164.9" text-anchor="end">+20%</text>
+        <text x="52" y="108.5" text-anchor="end">+40%</text>
+        <text x="52" y="52.2"  text-anchor="end">+60%</text>
+        <!-- x labels -->
+        <text x="60"  y="350" text-anchor="middle">0</text>
+        <text x="153" y="350" text-anchor="middle">15</text>
+        <text x="370" y="350" text-anchor="middle">50</text>
+        <text x="680" y="350" text-anchor="middle">100</text>
+        <text x="370" y="375" text-anchor="middle" style="letter-spacing:2px;">ACTION SPEED RATING</text>
+
+        <!-- breakeven marker at Rating 15 -->
+        <line x1="153" y1="217.3" x2="153" y2="330" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- verified curve: (0,-38) (10,-8) (13,-2) (15,0) (33,22.5) (45,34.5) (49,37.5) (100,63) -->
+        <polyline class="series-line" points="60,324.3 122,239.8 140.6,222.9 153,217.3 264.6,153.9 339,120 363.8,111.6 680,39.7" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="324.3" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="122" cy="239.8" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="140.6" cy="222.9" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="217.3" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="264.6" cy="153.9" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="339" cy="120" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="363.8" cy="111.6" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="39.7" r="4" fill="var(--torch)"/>
+
+        <text x="64" y="316" fill="var(--torch)">-38%</text>
+        <text x="628" y="32" fill="var(--torch)">+63%</text>
+        <text x="158" y="206" fill="var(--parchment)">0% at Rating 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-38% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">+63% at 100.</span>
+      <span>Reaching that Rating through Agility alone takes 4 Agility per point. Through Dexterity, it takes 1.33.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Agility — and this one ends in a genuine tie, so it's shown honestly rather than picking a fake winner.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt="Rogue">
+        <div class="top-class-name">ROGUE</div>
+        <div class="top-class-stat">BASE AGI 25</div>
+        <p class="top-class-note">Highest Agility in the game, and by a wide margin — the entire stealth-and-reposition kit assumes you're already faster than whatever's chasing you.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt="Ranger">
+        <div class="top-class-name">RANGER</div>
+        <div class="top-class-stat">BASE AGI 20</div>
+        <p class="top-class-note">Second-highest, and it's not a coincidence — kiting only works if you can actually out-run what you just shot.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3 (TIE)</span>
+        <div class="top-class-tie">
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt="Fighter">
+            <div class="top-class-name">FIGHTER</div>
+          </div>
+          <div class="top-class-tie-item">
+            <img class="top-class-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt="Wizard">
+            <div class="top-class-name">WIZARD</div>
+          </div>
+        </div>
+        <div class="top-class-stat">BASE AGI 15</div>
+        <p class="top-class-note">An unlikely pairing. Fighter's 15 is just "balanced across the board." Wizard leans on it out of necessity — with almost nothing else to fall back on if a fight closes the distance, getting away is often the whole plan.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">25</span></div>
+        <div class="rank-row"><span class="rank-num">2</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">20</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">5</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">14</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">6</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">13</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">10</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">10</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">Agility promises two things — moving faster and acting faster — and only half-delivers on the second one. The move speed side is real but hard-capped: +10% is the ceiling no matter how much you stack, and there's a flat penalty for walking, crouching, or backing up that Agility can't buy you out of. The action speed side is where it gets deceptive: Agility is only 25% of that formula, so a build chasing "fast attacks and fast reloads" through Agility alone is fighting an uphill battle that Dexterity would win in a third of the points. If raw movement is the goal, Agility earns its place. If it's actually about swinging faster, it's the wrong stat to be maxing — that one's coming when we cover Dexterity.</p>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Agility" target="_blank" rel="noopener">Agility</a>, <a href="https://darkanddarker.wiki.spellsandguns.com/Movement" target="_blank" rel="noopener">Movement</a>, and <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats</a> pages, plus individual class pages. The Move Speed tier breakpoints specifically aren't fully documented anywhere we could find — the baseline, cap, and curve shape are confirmed; the point-by-point rates are not.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

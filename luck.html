@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Luck &amp; Stats // The Tavern</title>
+<title>Luck // The Tavern</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -33,7 +33,7 @@
 
   <!-- ═══════════ PAGE HERO ═══════════ -->
   <section class="hero">
-    <div class="page-hero luck">
+    <div class="page-hero stats">
       <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="4.5" y="4.5" width="15" height="15" rx="2.5" stroke="currentColor" stroke-width="1.4"/>
         <circle cx="9" cy="9" r="1.1" fill="currentColor"/>
@@ -44,21 +44,224 @@
       </svg>
       <span class="tier-tag">Uncommon</span>
     </div>
-    <h1>LUCK &amp; STATS</h1>
-    <p class="lede">How the Luck stat actually affects extraction rolls and item finds, plus the rest of the stat sheet.</p>
+    <h1>LUCK</h1>
+    <p class="lede">The stat with a thousand Reddit arguments about whether it does anything. It does something — just not what people hope, and not nearly as much once you're near the cap.</p>
   </section>
 
-  <!-- ═══════════ WIP PANEL ═══════════ -->
-  <div class="wip-panel luck">
-    <svg class="hammer" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M3 21l7-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-      <path d="M9 15l4-4 4 4-4 4-4-4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-      <path d="M15 9l2-2 4 4-2 2-4-4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-    </svg>
-    <span class="wip-tag">STATUS: UNDER CONSTRUCTION</span>
-    <p class="wip-message" id="wipMessage">Loading…</p>
-    <a class="btn-return" href="index.html">← RETURN TO THE TAVERN</a>
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">85% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> the core rarity-shift numbers (0 vs. 500 Luck) came back identical across two independent searches, and both sets sum to exactly 100% — a strong internal-consistency check. The chest/key drop-rate curve and Luck-source values each come from a single wiki page rather than cross-verified sources.</span>
   </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Luck isn't a flat bonus and it doesn't guarantee anything. Every time you open a container or land the killing blow on a monster, the game rolls against a loot table — and your Luck stat reshapes the odds on that specific roll before it happens. Whoever opens the chest or gets the kill is whose Luck gets used, not the party's best.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Hard capped at <strong>500</strong> — points past that do nothing.</li>
+          <li>It's the looter's Luck that counts, not the team's.</li>
+          <li>It reshapes the <strong>whole</strong> rarity table at once, not one item at a time.</li>
+          <li>Returns diminish hard — the climb is steepest early and flattens near the cap.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT ACTUALLY MOVES</h4>
+        <ul>
+          <li><strong>Junk &amp; Poor</strong> get actively suppressed as Luck climbs.</li>
+          <li><strong>Common</strong> drifts down slightly.</li>
+          <li><strong>Uncommon</strong> barely moves — it's the pivot every other grade scales around.</li>
+          <li><strong>Rare through Unique</strong> all climb, hardest at the top end.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>0 VS 500 LUCK</span>
+  </div>
+
+  <!-- ═══════════ CHART 1: RARITY DISTRIBUTION SHIFT ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>RARITY ODDS, BEFORE AND AFTER</h3>
+    <p class="build-desc">Same container, same kill — just a different set of dice. This is the full rarity breakdown of a loot roll at zero Luck versus the 500 cap.</p>
+    <div class="chart-legend">
+      <span class="legend-item"><span class="swatch dim" style="background:var(--parchment-d)"></span>AT 0 LUCK</span>
+      <span class="legend-item"><span class="swatch solid" style="background:var(--parchment-d)"></span>AT 500 LUCK (CAPPED)</span>
+    </div>
+    <div class="bar-chart">
+      <div class="bar-row t-nothing">
+        <span class="bar-label">Junk</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:73.3%"></div></div><span class="bar-value">22%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:30.3%"></div></div><span class="bar-value">9.1%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-poor">
+        <span class="bar-label">Poor</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:83.3%"></div></div><span class="bar-value">25%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:34.5%"></div></div><span class="bar-value">10.3%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-common">
+        <span class="bar-label">Common</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:66.7%"></div></div><span class="bar-value">20%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:41.4%"></div></div><span class="bar-value">12.4%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-uncommon">
+        <span class="bar-label">Uncommon</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:50.0%"></div></div><span class="bar-value">15%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:41.4%"></div></div><span class="bar-value">12.4%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-rare">
+        <span class="bar-label">Rare</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:33.3%"></div></div><span class="bar-value">10%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:96.7%"></div></div><span class="bar-value">29.0%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-epic">
+        <span class="bar-label">Epic</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:16.7%"></div></div><span class="bar-value">5%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:53.5%"></div></div><span class="bar-value">16.1%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-legendary">
+        <span class="bar-label">Legendary</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:6.7%"></div></div><span class="bar-value">2%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:23.5%"></div></div><span class="bar-value">7.0%</span></div>
+        </div>
+      </div>
+      <div class="bar-row t-unique">
+        <span class="bar-label">Unique</span>
+        <div class="bar-track">
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill dim" style="width:3.3%"></div></div><span class="bar-value">1%</span></div>
+          <div class="bar-fill-row"><div class="bar-track-bg"><div class="bar-fill solid" style="width:12.1%"></div></div><span class="bar-value">3.6%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ STACKING LUCK ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>STACKING LUCK</h3>
+    <p class="build-desc">Ways to actually push the stat up, roughly ordered by how much they're worth chasing. You don't need all of these — just enough to get where you're going before the cap makes the rest pointless.</p>
+    <div class="confidence-badge conf-med inline">
+      <span class="conf-pct">65% CONFIDENT</span>
+      <span class="conf-why"><strong>Why:</strong> the wiki's own Luck page and Stats page gave different numbers for some of these sources (e.g. the Bard perk value). We went with the more detailed of the two, but treat the exact per-item figures here as approximate.</span>
+    </div>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>GEAR &amp; CONSUMABLES</h4>
+        <ul>
+          <li><strong>Unique enchant</strong> — Chest, Legs, or Necklace: +200 each</li>
+          <li><strong>Unique enchant</strong> — Head, Feet, Hands, Cloak, Ring (×2 slots): +100 each</li>
+          <li><strong>Great Potion of Luck</strong> (max roll): +150</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>PERKS &amp; BLESSINGS</h4>
+        <ul>
+          <li><strong>Bard — Wanderer's Luck</strong> perk: up to +100</li>
+          <li><strong>Religion blessing</strong> (max devotion): +30</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ CHART 2: DIMINISHING RETURNS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>DIMINISHING RETURNS IN ACTION</h3>
+    <p class="build-desc">Same idea, different lens. This tracks how much your odds actually move — for five specific high-value pulls — at the Luck values you'll realistically hit along the way. Watch how much flatter the climb gets after the first chunk of points.</p>
+    <div class="chart-legend">
+      <span class="legend-item"><span class="swatch" style="background:var(--torch)"></span>BOSS KEYS</span>
+      <span class="legend-item"><span class="swatch" style="background:var(--r-rare)"></span>GOLDEN CHEST / SMALL COFFER</span>
+      <span class="legend-item"><span class="swatch" style="background:var(--r-epic)"></span>LION'S HEAD CHEST</span>
+    </div>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="50" y1="320" x2="680" y2="320"/>
+        <line class="grid-line" x1="50" y1="245" x2="680" y2="245"/>
+        <line class="grid-line" x1="50" y1="170" x2="680" y2="170"/>
+        <line class="grid-line" x1="50" y1="95"  x2="680" y2="95"/>
+        <line class="grid-line" x1="50" y1="20"  x2="680" y2="20"/>
+        <!-- axes -->
+        <line class="axis-line" x1="50" y1="20" x2="50" y2="320"/>
+        <line class="axis-line" x1="50" y1="320" x2="680" y2="320"/>
+        <!-- y labels -->
+        <text x="42" y="324" text-anchor="end">0%</text>
+        <text x="42" y="249" text-anchor="end">25%</text>
+        <text x="42" y="174" text-anchor="end">50%</text>
+        <text x="42" y="99"  text-anchor="end">75%</text>
+        <text x="42" y="24"  text-anchor="end">100%</text>
+        <!-- x labels -->
+        <text x="50"  y="340" text-anchor="middle">0</text>
+        <text x="176" y="340" text-anchor="middle">100</text>
+        <text x="365" y="340" text-anchor="middle">250</text>
+        <text x="491" y="340" text-anchor="middle">350</text>
+        <text x="680" y="340" text-anchor="middle">500</text>
+        <text x="365" y="365" text-anchor="middle" style="letter-spacing:2px;">LUCK</text>
+
+        <!-- Boss Keys: 50 / 63 / 74 / 78 / 83 -->
+        <polyline class="series-line" points="50,170 176,131 365,98 491,86 680,71" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="50" cy="170" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="176" cy="131" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="365" cy="98" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="491" cy="86" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="71" r="4" fill="var(--torch)"/>
+        <text x="54" y="162" fill="var(--torch)">50%</text>
+        <text x="628" y="60" fill="var(--torch)">83%</text>
+
+        <!-- Golden Chest / Small Coffer: 25 / 36 / 49 / 55 / 63 -->
+        <polyline class="series-line" points="50,245 176,212 365,173 491,155 680,131" stroke="var(--r-rare)"/>
+        <circle class="series-dot" cx="50" cy="245" r="4" fill="var(--r-rare)"/>
+        <circle class="series-dot" cx="176" cy="212" r="4" fill="var(--r-rare)"/>
+        <circle class="series-dot" cx="365" cy="173" r="4" fill="var(--r-rare)"/>
+        <circle class="series-dot" cx="491" cy="155" r="4" fill="var(--r-rare)"/>
+        <circle class="series-dot" cx="680" cy="131" r="4" fill="var(--r-rare)"/>
+        <text x="54" y="237" fill="var(--r-rare)">25%</text>
+        <text x="628" y="121" fill="var(--r-rare)">63%</text>
+
+        <!-- Lion's Head Chest: 3 / 5 / 8 / 10 / 13 -->
+        <polyline class="series-line" points="50,311 176,305 365,296 491,290 680,281" stroke="var(--r-epic)"/>
+        <circle class="series-dot" cx="50" cy="311" r="4" fill="var(--r-epic)"/>
+        <circle class="series-dot" cx="176" cy="305" r="4" fill="var(--r-epic)"/>
+        <circle class="series-dot" cx="365" cy="296" r="4" fill="var(--r-epic)"/>
+        <circle class="series-dot" cx="491" cy="290" r="4" fill="var(--r-epic)"/>
+        <circle class="series-dot" cx="680" cy="281" r="4" fill="var(--r-epic)"/>
+        <text x="54" y="303" fill="var(--r-epic)">3%</text>
+        <text x="628" y="272" fill="var(--r-epic)">13%</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>Too rare to share the same scale:</strong>
+      <span>Heavy Ornate Chest goes</span>
+      <span class="callout-nums">0.5% → 2.5%</span>
+      <span>from 0 to 500 Luck — roughly a 5x jump, just starting from almost nothing.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ IS IT WORTH IT ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>IS IT WORTH IT?</h3>
+    <p class="build-desc">Depends what you're comparing it to. Luck doesn't add new items to a table or protect you in a fight — it only reweights odds among what could already drop. Its real impact concentrates on Rare-and-above: Legendary odds more than triple and Unique odds more than triple from 0 to 500. But because the curve flattens hard near the cap, the first chunk of Luck you stack is worth far more than the last. Chase it on your biggest opportunities — boss kills, golden chests — not by sacrificing survivability to min-max every slot. Dead characters don't get to roll the dice at all.</p>
+  </div>
+
+  <p class="class-note">Sourced from the <a href="https://darkanddarker.wiki.spellsandguns.com/Luck" target="_blank" rel="noopener">wiki's Luck page</a>, the <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats page</a>, the <a href="https://darkanddarker.wiki.spellsandguns.com/Droprates" target="_blank" rel="noopener">Droprates page</a>, and community data-mining. Luck gets touched almost every balance patch — if these numbers feel off, those links are the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
 
 </div><!-- /wrap -->
 
@@ -70,7 +273,6 @@
   </div>
 </footer>
 
-<script src="wip.js"></script>
 <script>
 document.getElementById('fYear').textContent = new Date().getFullYear();
 </script>

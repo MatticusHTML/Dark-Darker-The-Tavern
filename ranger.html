@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranger // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 3Q3 12 8 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M8 3 8 21" stroke="currentColor" stroke-width="1" stroke-dasharray="1.5 2.5"/>
+            <path d="M5 12h14M15 8l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>RANGER<em>The Astute Hunter</em></h1>
+        <p class="lede">Wins fights before you're close enough to swing back. Bows, crossbows, and traps — the class with the least room for error and the least reason to ever let you get near it.</p>
+      </div>
+      <div class="hero-art" data-class="Ranger" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> base stats, perks, and abilities are transcribed directly from the wiki's Ranger page. The squire loadouts and the three-playstyle framing are our own synthesis from general gear logic, not an officially documented build list — treat those as a strong starting point, not gospel.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base kit leans hard into Agility and Resourcefulness, with solid Dexterity — Strength and Will are an afterthought. That's the whole class in one sentence: fast, precise, fragile. Every playstyle below is a different answer to the same question — how do you keep distance and never let the fight become fair.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Loot your own arrows back off corpses and misses — ammo runs out faster than you think.</li>
+          <li>Firing <strong>Quickshot</strong> or <strong>Multishot</strong> and cancelling before release refunds the shot instantly — free practice reps mid-fight.</li>
+          <li>Hide traps somewhere a chasing player won't look: doorway blind spots, under a corpse, in shadow.</li>
+          <li>Fight from doorways and corners — cover that blocks their return shot but not yours wins the trade by itself.</li>
+          <li>You lose almost every fight that reaches melee range. Plan the disengage before you take the first shot, not after.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> highest sustained ranged damage in the game, tracks footsteps, sets traps, fastest campfire in the dungeon.</li>
+          <li><strong>Weak:</strong> thin melee weapon pool, loses trades up close, squishy if caught out of position.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">A note on Strength: none of the builds below list it as a priority stat, and that's still correct — but don't dump it to zero. Physical Power Bonus (the flat damage multiplier Strength provides) applies to bow and crossbow damage exactly the same as it does to melee. Below 15 Physical Power you're in a damage penalty regardless of how fast or accurate your shot is. Full breakdown on the <a href="strength.html">Strength page</a>.</p>
+
+  <div class="confidence-badge conf-med inline">
+    <span class="conf-pct">65% CONFIDENT</span>
+    <span class="conf-why"><strong>Why (squire loadouts specifically):</strong> the perks and abilities in each build below are wiki-sourced, but the exact gear picks are our reasoning about which squire-tier items suit each playstyle, not a documented "best build" list.</span>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: LONGBOW PRECISION ARCHER ═══════════ -->
+  <div class="build-card">
+    <h3>THE LONGBOW ARCHER</h3>
+    <p class="build-desc">The default identity for a reason — stack accuracy and headshot damage, hang back at max range, and end fights in two or three arrows before the other side closes the gap. Highest skill ceiling, least forgiving of bad positioning.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Dexterity<span class="rank">Primary</span></span>
+      <span class="stat-pill">Agility<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Longbow (Woodsman)</li>
+          <li><strong>Sidearm:</strong> Short Sword or dagger (Weaponsmith) — emergency only</li>
+          <li><strong>Armor:</strong> full light leather set (Leathersmith) — stay under the weight threshold, don't sacrifice movement for armor value</li>
+          <li><strong>Head:</strong> Ranger Hood / Forest Hood if unlocked (Tailor)</li>
+          <li>Extra arrows, bandages, minor healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Nimble Hands</strong> — 15% faster bow draw</li>
+          <li><strong>Sharpshooter</strong> — +15% headshot damage</li>
+          <li><strong>Windfletch</strong> — +15% projectile speed</li>
+          <li><strong>Ranged Weapons Mastery</strong> — flat physical power bonus</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Penetrating Shot</strong> — pierces targets, bonus headshot penetration</li>
+          <li><strong>Overdraw</strong> — hold the draw, stack up to +25%/sec damage</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: CROSSBOW SKIRMISHER ═══════════ -->
+  <div class="build-card">
+    <h3>THE CROSSBOW SKIRMISHER</h3>
+    <p class="build-desc">Trades the longbow's draw-and-hold skill check for flat-out power — heavier bolts, harder hits, steadier aim while you wait out the reload. Better fit if you want raw damage per hit over sustained DPS, and more forgiving of imperfect timing.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Strength<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Standard or Windlass Crossbow (Woodsman / Weaponsmith)</li>
+          <li><strong>Sidearm:</strong> Arming Sword (Weaponsmith) — enough to actually trade in melee if forced</li>
+          <li><strong>Armor:</strong> leather-plate mix (Leathersmith / Armourer) — the Strength investment means you can afford more weight than the bow builds</li>
+          <li>Extra bolts, bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Crossbow Mastery</strong> — physical power + 50% reload speed</li>
+          <li><strong>Sharpshooter</strong> — +15% headshot damage</li>
+          <li><strong>Quick Reload</strong> — +50% action speed while reloading</li>
+          <li><strong>Longshot Expert</strong> — bonus damage at 15m+ range</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Penetrating Shot</strong> — pierces targets, bonus headshot penetration</li>
+          <li><strong>True Shot</strong> — bonus projectile speed and physical power</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: MOBILE KITER / TRAPPER ═══════════ -->
+  <div class="build-card">
+    <h3>THE MOBILE KITER</h3>
+    <p class="build-desc">Built around never being where the last arrow came from. Lean all-in on movement speed, keep fights at a distance you control, and use traps to punish anyone who tries to close it. Lower burst than the other two, but the hardest build in the game to actually pin down.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Agility<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Recurve or Survival Bow (Woodsman) — lighter draw, faster follow-up than the longbow</li>
+          <li><strong>Sidearm:</strong> Hand Crossbow or dagger (Weaponsmith) — stays light</li>
+          <li><strong>Armor:</strong> lightest cloth/leather pieces available (Tailor / Leathersmith) — every point of weight saved is movement speed kept</li>
+          <li>Bear traps + extra torches (Woodsman)</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Kinesthesia</strong> — +15% movement speed while drawing</li>
+          <li><strong>Nimble Hands</strong> — 15% faster bow draw</li>
+          <li><strong>Windfletch</strong> — +15% projectile speed</li>
+          <li><strong>Chase</strong> — detect footsteps within 5.5m</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Back Step</strong> — instant 4m retreat, works mid-air</li>
+          <li><strong>Quickshot</strong> — rapid-fire 2–4 arrows, keeps pressure on while repositioning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Compiled from the <a href="https://darkanddarker.wiki.spellsandguns.com/Ranger" target="_blank" rel="noopener">official wiki's Ranger page</a> and current community build guides. Perks, skills, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

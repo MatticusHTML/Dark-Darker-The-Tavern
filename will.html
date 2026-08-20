@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 4h12l4 6-10 10L2 10l4-6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M2 10h20M9 4l3 6-3 10M15 4l-3 6 3 10" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>WILL</h1>
+    <p class="lede">Strength's magical twin, except it's not one system wearing a robe — it's four. Damage, resistance, and duration on both ends, and none of them move together.</p>
+  </section>
+
+  <div class="confidence-badge conf-med">
+    <span class="conf-pct">78% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> Buff Duration and the Magic Resistance conversion table were both verified by summing every tier to their stated endpoints — a 10-tier table in Magic Resistance's case. Debuff Duration only has two confirmed data points; the shape connecting them isn't verified, and that section is flagged separately below.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Will runs four separate systems at once. Two are damage-and-buff mechanics that behave like close cousins of Strength's curve. One is a defensive rating with a cap that Will alone can't actually reach. And one is an inverted mechanic where <em>low</em> Will actively hurts you against enemy debuffs — not just fails to help.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li><strong>Magic Power Bonus</strong> — Will → Magic Power is 1:1, and the bonus curve is the exact same shape as Strength's Physical Power Bonus. Full breakdown is on the Strength page.</li>
+          <li><strong>Buff Duration</strong> — shares that same shape through the first 50 points, then keeps climbing further: +60% at 100 Will, not +50%.</li>
+          <li><strong>Magic Resistance</strong> — a separate rating. Will alone only takes you from -20 to 209 on it; the real 65% Damage Reduction cap needs roughly 300, which requires gear on top.</li>
+          <li><strong>Debuff Duration</strong> — inverted. Low Will makes debuffs last <em>longer</em>, not just fails to shorten them.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Buff Duration 0→15 pulls you out of a penalty — same breakeven-at-15 pattern as every stat covered so far.</li>
+          <li>Will's Magic Resistance range (-20 to 209 rating) only translates to roughly <strong>-35% to +48%</strong> Damage Reduction — real, but nowhere near the 65% ceiling.</li>
+          <li>Debuff Duration swings hardest of anything on the sheet: <strong>4x normal length at 0 Will</strong> down to under half at 100.</li>
+          <li>Zero Will isn't just "no bonus" here — it's an active penalty across three systems simultaneously.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>BUFF DURATION</span>
+  </div>
+
+  <!-- ═══════════ CHART: BUFF DURATION CURVE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE BUFF DURATION BONUS CURVE</h3>
+    <p class="build-desc">Nearly identical to Strength's Physical Power Bonus curve for the first 50 points — same breakpoints, same rates — but it doesn't taper off the same way after that. This one keeps paying at a flat +0.5% per point all the way to 100.</p>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="241.4" x2="680" y2="241.4"/>
+        <line class="grid-line" x1="60" y1="64.3"  x2="680" y2="64.3"/>
+        <line class="axis-line" x1="60" y1="152.9" x2="680" y2="152.9" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="330"/>
+        <line class="axis-line" x1="60" y1="330" x2="680" y2="330"/>
+        <!-- y labels -->
+        <text x="52" y="334" text-anchor="end">-80%</text>
+        <text x="52" y="245.4" text-anchor="end">-40%</text>
+        <text x="52" y="156.9" text-anchor="end">0%</text>
+        <text x="52" y="68.3"  text-anchor="end">+40%</text>
+        <!-- x labels -->
+        <text x="60"  y="350" text-anchor="middle">0</text>
+        <text x="153" y="350" text-anchor="middle">15</text>
+        <text x="370" y="350" text-anchor="middle">50</text>
+        <text x="680" y="350" text-anchor="middle">100</text>
+        <text x="370" y="375" text-anchor="middle" style="letter-spacing:2px;">WILL</text>
+
+        <!-- breakeven marker at WILL 15 -->
+        <line x1="153" y1="152.9" x2="153" y2="330" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- verified curve: (0,-80) (5,-30) (7,-20) (11,-8) (15,0) (50,35) (100,60) -->
+        <polyline class="series-line" points="60,330 91,219.3 103.4,197.1 128.2,170.6 153,152.9 370,75.4 680,20" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="330" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="91" cy="219.3" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="103.4" cy="197.1" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="128.2" cy="170.6" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="152.9" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="370" cy="75.4" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="20" r="4" fill="var(--torch)"/>
+
+        <text x="64" y="322" fill="var(--torch)">-80%</text>
+        <text x="620" y="32" fill="var(--torch)">+60%</text>
+        <text x="158" y="143" fill="var(--parchment)">0% at WILL 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-80% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">+60% at 100.</span>
+      <span>A slightly better ceiling than Strength's equivalent curve, for reaching the same amount of points.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ MAGIC RESISTANCE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>MAGICAL DAMAGE REDUCTION</h3>
+    <p class="build-desc">This one isn't a direct Will curve — Will feeds a Magic Resistance <em>rating</em>, and that rating converts to Damage Reduction % through its own scale (one shared with gear and other bonus sources, capped hard at 65%). Will by itself only moves you across part of that scale.</p>
+    <div class="chart-callout">
+      <strong>Will's actual range on that scale:</strong>
+      <span class="callout-nums">-35% at 0 Will</span>
+      <span>→</span>
+      <span class="callout-nums">+47.8% at 100 Will.</span>
+      <span>The 65% cap needs a rating of roughly 300 — Will alone tops out around 209. The rest has to come from gear.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ DEBUFF DURATION ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>DEBUFF DURATION — THE ONE THAT'S BACKWARDS</h3>
+    <p class="build-desc">Every other curve on this sheet rewards you for having more of a stat. This one punishes you for having too little. At 0 Will, enemy debuffs on you last <strong>four times</strong> as long as normal — not a missing bonus, an active multiplier working against you.</p>
+    <div class="confidence-badge conf-low inline">
+      <span class="conf-pct">50% CONFIDENT</span>
+      <span class="conf-why"><strong>Why:</strong> only the two endpoints (0 Will and 100 Will) are confirmed. We don't have tier data for the shape between them, and the stated -95% floor may not be reachable through Will alone.</span>
+    </div>
+    <div class="chart-callout">
+      <strong>The swing:</strong>
+      <span class="callout-nums">400% at 0 Will</span>
+      <span>(4x duration)</span>
+      <span>→</span>
+      <span class="callout-nums">-37.5% at 100 Will</span>
+      <span>(well under half). A theoretical floor of -95% exists on the books, but reaching it needs more than Will alone provides.</span>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>WHO BENEFITS</h2>
+    <span>TOP 3 CLASSES</span>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Will — no ties this time, a clean top three.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt="Sorcerer">
+        <div class="top-class-name">SORCERER</div>
+        <div class="top-class-stat">BASE WILL 25</div>
+        <p class="top-class-note">Highest Will in the game — the whole "raw magic, no manual" identity depends on hitting harder and resisting more than anyone else can afford to.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt="Cleric">
+        <div class="top-class-name">CLERIC</div>
+        <div class="top-class-stat">BASE WILL 23</div>
+        <p class="top-class-note">Makes sense for damage and duration, but the resistance number matters just as much — Cleric is built to stand in the middle of a fight, not behind it.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt="Warlock">
+        <div class="top-class-name">WARLOCK</div>
+        <div class="top-class-stat">BASE WILL 22</div>
+        <p class="top-class-note">The other Will-heavy caster, for a similar reason to Sorcerer — a kit that trades safety for power needs the stat that makes that power actually land.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">25</span></div>
+        <div class="rank-row"><span class="rank-num">2</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">23</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">22</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">20</span></div>
+        <div class="rank-row"><span class="rank-num">5</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">18</span></div>
+        <div class="rank-row"><span class="rank-num">5</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">18</span></div>
+        <div class="rank-row"><span class="rank-num">7</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">11</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">10</span></div>
+        <div class="rank-row"><span class="rank-num">9</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">10</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">Will is the messiest stat on the sheet so far, because it's not really one system — it's four, and they don't all move together. The magic damage side behaves exactly like Strength's curve, so if that page made sense, this one will too. The real story is the other three: Buff Duration rewards you slightly more at the cap than Strength does, Magic Resistance caps out well short of its theoretical ceiling if you're relying on Will alone, and Debuff Duration is the only mechanic covered so far that actively punishes zero investment instead of just failing to reward it. If you're playing anything that casts spells, dumping Will isn't "suboptimal" the way ignoring Luck is — it's a compounding tax on your damage, your buffs, and how long enemy debuffs stick to you, all at once.</p>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Will" target="_blank" rel="noopener">Will</a> and <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats</a> pages, plus individual class pages. The Magic Resistance and Debuff Duration figures reflect Will's own contribution specifically — both systems accept other sources (gear, buffs) that push well past what Will alone provides.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

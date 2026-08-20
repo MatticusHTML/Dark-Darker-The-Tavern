@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resourcefulness // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="page-hero stats">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M12 3v2.4M12 18.6V21M21 12h-2.4M5.4 12H3M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7M18.4 18.4l-1.7-1.7M7.3 7.3 5.6 5.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="tier-tag">Uncommon</span>
+    </div>
+    <h1>RESOURCEFULNESS</h1>
+    <p class="lede">The last stat on the sheet, and the one doing the most quiet, unglamorous work — chests open faster, skills come back sooner, and Bard's songs actually last. Nothing here shows up in a damage number, but all of it shows up in a fight.</p>
+  </section>
+
+  <div class="confidence-badge conf-med">
+    <span class="conf-pct">75% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> Cooldown Reduction and Persuasiveness are both fully verified against their stated endpoints. Interaction Speed's percentage curve only has two confirmed points, and the wiki itself flags the underlying Dexterity/Resourcefulness formula as "pending confirmation" after a recent rework — the softest claim on this page, flagged separately below.</span>
+  </div>
+
+  <!-- ═══════════ HOW IT WORKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>HOW IT ACTUALLY WORKS</h3>
+    <p class="build-desc">Resourcefulness runs three systems, and it's the dominant stat in the one it shares. It's the majority partner (75%) in Interaction Speed alongside Dexterity — the exact reverse of Dexterity's own minority role there. It fully owns Cooldown Reduction on its own. And for Bard specifically, it governs Persuasiveness — how long songs actually last.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>THE KEY FACTS</h4>
+        <ul>
+          <li>Interaction Speed Rating = Dexterity × 0.25 + <strong>Resourcefulness × 0.75</strong> — full weight comparison is on the Dexterity page.</li>
+          <li>Cooldown Reduction is entirely Resourcefulness's own — no other stat touches it. Hard capped at <strong>65%</strong>.</li>
+          <li>Persuasiveness starts at 0 and reaches 57.5 at 100 Resourcefulness. Bard's base Resourcefulness (15) lines up exactly with a 1.0x song-duration multiplier — the "no bonus, no penalty" starting point.</li>
+          <li>None of these three systems affect damage, healing, or survivability directly — this stat is pure tempo.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WHAT MOVES THE NEEDLE</h4>
+        <ul>
+          <li>Cooldown Reduction 0→15 climbs out of a penalty — the same breakeven-at-15 shape as every stat covered so far, derived by interpolation within a confirmed linear tier.</li>
+          <li>0→20 is the steepest stretch: +2% per point.</li>
+          <li>50→100 flattens to +0.5% per point, but still reaches the full 65% cap right at 100 — no wasted points on this curve.</li>
+          <li>Persuasiveness is worth double the rate below 15 (+1/pt) compared to above it (+0.5/pt) — front-loaded, like most of the sheet.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE NUMBERS</h2>
+    <span>COOLDOWN REDUCTION</span>
+  </div>
+
+  <!-- ═══════════ CHART: COOLDOWN REDUCTION ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>THE COOLDOWN REDUCTION CURVE</h3>
+    <p class="build-desc">Fully verified, and it lands exactly on its own cap — the 50-100 tier's math finishes at precisely 65% right as Resourcefulness hits 100, with nothing wasted on either side.</p>
+    <div class="line-chart-wrap">
+      <svg class="line-chart" viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg">
+        <!-- gridlines -->
+        <line class="grid-line" x1="60" y1="99.1" x2="680" y2="99.1"/>
+        <line class="axis-line" x1="60" y1="204.5" x2="680" y2="204.5" style="stroke-width:1.3;opacity:.8;"/>
+        <!-- axes -->
+        <line class="axis-line" x1="60" y1="20" x2="60" y2="310"/>
+        <line class="axis-line" x1="60" y1="310" x2="680" y2="310"/>
+        <!-- y labels -->
+        <text x="52" y="314" text-anchor="end">-40%</text>
+        <text x="52" y="208.5" text-anchor="end">0%</text>
+        <text x="52" y="103.1" text-anchor="end">+40%</text>
+        <text x="52" y="28"   text-anchor="end">+65%</text>
+        <!-- x labels -->
+        <text x="60"  y="330" text-anchor="middle">0</text>
+        <text x="184" y="330" text-anchor="middle">20</text>
+        <text x="370" y="330" text-anchor="middle">50</text>
+        <text x="680" y="330" text-anchor="middle">100</text>
+        <text x="370" y="352" text-anchor="middle" style="letter-spacing:2px;">RESOURCEFULNESS</text>
+
+        <!-- breakeven marker at RES 15 (interpolated within the confirmed 0-20 linear tier) -->
+        <line x1="153" y1="204.5" x2="153" y2="310" stroke="var(--iron-lit)" stroke-width="1" stroke-dasharray="3 3"/>
+
+        <!-- verified curve: (0,-30) (15,0) (20,10) (50,40) (100,65) -->
+        <polyline class="series-line" points="60,283.6 153,204.5 184,178.2 370,99.1 680,33.2" stroke="var(--torch)"/>
+        <circle class="series-dot" cx="60" cy="283.6" r="4" fill="var(--torch)"/>
+        <circle cx="153" cy="204.5" r="5.5" fill="var(--parchment)" stroke="var(--torch)" stroke-width="2"/>
+        <circle class="series-dot" cx="184" cy="178.2" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="370" cy="99.1" r="4" fill="var(--torch)"/>
+        <circle class="series-dot" cx="680" cy="33.2" r="4" fill="var(--torch)"/>
+
+        <text x="64" y="276" fill="var(--torch)">-30%</text>
+        <text x="618" y="26" fill="var(--torch)">+65%</text>
+        <text x="158" y="196" fill="var(--parchment)">0% at RES 15</text>
+      </svg>
+    </div>
+    <div class="chart-callout">
+      <strong>The whole story in three numbers:</strong>
+      <span class="callout-nums">-30% at 0</span>
+      <span>→</span>
+      <span class="callout-nums">0% at 15</span>
+      <span>→</span>
+      <span class="callout-nums">+65% at 100 (the hard cap).</span>
+      <span>This is the only curve on the sheet that reaches its own ceiling exactly at 100 — no points left over.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ INTERACTION SPEED ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>INTERACTION SPEED</h3>
+    <p class="build-desc">Resourcefulness carries three-quarters of the weight here, with Dexterity making up the rest — the exact mirror of Dexterity's own page, where Resourcefulness was the dominant partner. Full weight comparison lives on the <a href="dexterity.html">Dexterity page</a>; this is the curve that weight feeds into.</p>
+    <div class="confidence-badge conf-low inline">
+      <span class="conf-pct">45% CONFIDENT</span>
+      <span class="conf-why"><strong>Why:</strong> only two points on this curve are confirmed, not a full tier breakdown. More importantly, the wiki itself notes this formula recently changed from an older Agility-based version and marks the current one "pending confirmation" — meaning even the source isn't fully settled on it yet.</span>
+    </div>
+    <div class="chart-callout">
+      <strong>The confirmed range:</strong>
+      <span class="callout-nums">-26% at 0 rating</span>
+      <span>→</span>
+      <span class="callout-nums">+152% at 100 rating.</span>
+      <span>Since Resourcefulness supplies 75% of that rating, it's doing most of the work to move you along this range — but treat the exact shape between these two points as unconfirmed.</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ PERSUASIVENESS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>PERSUASIVENESS (BARD SONG DURATION)</h3>
+    <p class="build-desc">Relevant to exactly one class, but fully verified. Governs how long a Bard's songs actually last on their targets, on top of whatever Buff/Debuff Duration the receiver already has.</p>
+    <div class="chart-callout">
+      <strong>The shape:</strong>
+      <span class="callout-nums">0 at RES 0</span>
+      <span>→</span>
+      <span class="callout-nums">15 at RES 15 (1.0x — baseline)</span>
+      <span>→</span>
+      <span class="callout-nums">57.5 at RES 100.</span>
+      <span>Bard's own base Resourcefulness is exactly 15 — a fresh Bard starts this system at neutral, not behind.</span>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>WHO BENEFITS</h2>
+    <span>TOP 3 CLASSES</span>
+  </div>
+
+  <!-- ═══════════ TOP 3 CLASSES ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>TOP 3 CLASSES</h3>
+    <p class="build-desc">Ranked by base Resourcefulness — clean top three this time, no ties.</p>
+    <div class="top-classes">
+      <div class="top-class-card rank-1">
+        <span class="top-class-rank">#1</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt="Rogue">
+        <div class="top-class-name">ROGUE</div>
+        <div class="top-class-stat">BASE RES 25</div>
+        <p class="top-class-note">Highest Resourcefulness in the game, and it's not a coincidence — Rogue's whole kit is picking locks, disarming traps, and looting faster than anyone else in the room.</p>
+      </div>
+      <div class="top-class-card rank-2">
+        <span class="top-class-rank">#2</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt="Ranger">
+        <div class="top-class-name">RANGER</div>
+        <div class="top-class-stat">BASE RES 23</div>
+        <p class="top-class-note">Second-highest, and it lines up with everything else about the class — faster interactions mean faster looting between fights, and shorter cooldowns mean traps come back quicker.</p>
+      </div>
+      <div class="top-class-card rank-3">
+        <span class="top-class-rank">#3</span>
+        <img class="top-class-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt="Druid">
+        <div class="top-class-name">DRUID</div>
+        <div class="top-class-stat">BASE RES 18</div>
+        <p class="top-class-note">The stat that makes shapeshifting actually functional mid-fight — Druid leans on cooldown reduction harder than almost anyone else on the roster.</p>
+      </div>
+    </div>
+
+    <details class="stat-reveal">
+      <summary>SHOW ALL 10 CLASSES</summary>
+      <div class="full-rank-list">
+        <div class="rank-row"><span class="rank-num">1</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Rogue_M.png" alt=""><span class="rank-name">Rogue</span><span class="rank-value">25</span></div>
+        <div class="rank-row"><span class="rank-num">2</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Ranger_M.png" alt=""><span class="rank-name">Ranger</span><span class="rank-value">23</span></div>
+        <div class="rank-row"><span class="rank-num">3</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Druid_M.png" alt=""><span class="rank-name">Druid</span><span class="rank-value">18</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Fighter_M.png" alt=""><span class="rank-name">Fighter</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Bard_M.png" alt=""><span class="rank-name">Bard</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">4</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Wizard_M.png" alt=""><span class="rank-name">Wizard</span><span class="rank-value">15</span></div>
+        <div class="rank-row"><span class="rank-num">7</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Warlock_M.png" alt=""><span class="rank-name">Warlock</span><span class="rank-value">14</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Barbarian_M.png" alt=""><span class="rank-name">Barbarian</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Cleric_M.png" alt=""><span class="rank-name">Cleric</span><span class="rank-value">12</span></div>
+        <div class="rank-row"><span class="rank-num">8</span><img class="rank-thumb" src="assets/images/class-thumbs/C_Sorcerer_M.png" alt=""><span class="rank-name">Sorcerer</span><span class="rank-value">12</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- ═══════════ WHAT THIS MEANS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>WHAT THIS MEANS FOR YOU</h3>
+    <p class="build-desc">Resourcefulness is the stat you notice by its absence, not its presence — nobody feels a damage number from it, but everybody feels the chest that opened a beat too slow, or the shapeshift that was still on cooldown when it mattered. Cooldown Reduction is the strongest, cleanest reason to invest: it's fully Resourcefulness's own, fully verified, and lands exactly on its cap with no wasted points. Interaction Speed is real but murkier — treat the exact numbers as a range, not gospel, until the wiki itself settles on the formula. And unless you're playing Bard, Persuasiveness is someone else's problem entirely. This closes out the stat sheet: eight stats in, and the pattern holds across almost all of them — the first ~15 points matter more than the rest combined, and dumping any single stat to zero costs you more than skipping it costs your build.</p>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Resourcefulness" target="_blank" rel="noopener">Resourcefulness</a> and <a href="https://darkanddarker.wiki.spellsandguns.com/Stats" target="_blank" rel="noopener">Stats</a> pages, plus individual class pages. Cooldown Reduction and Persuasiveness were both checked tier-by-tier against their stated endpoints. Interaction Speed carries the wiki's own "pending confirmation" flag on its underlying formula — the softest sourcing on this page, and called out above rather than smoothed over.</p>
+
+  <a class="btn-return" href="stats.html">← BACK TO THE STAT SHEET</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
