@@ -439,6 +439,28 @@ body::after{
 .rank-name{flex:1;min-width:0;font-family:var(--font-display);font-weight:600;font-size:16px;letter-spacing:1px;color:var(--parchment);}
 .rank-value{flex-shrink:0;font-family:var(--font-mono);font-size:16px;color:var(--torch);}
 
+/* clickable ranking rows — open the per-class explainer dialog */
+.rank-row.is-clickable{
+  cursor:pointer;border-radius:2px;padding-right:10px;
+  transition:background-color .15s;
+}
+.rank-row.is-clickable:hover,
+.rank-row.is-clickable:focus-visible{
+  background:color-mix(in srgb, var(--torch) 8%, transparent);
+  outline:none;
+}
+.rank-row.is-clickable:focus-visible{
+  box-shadow:0 0 0 1px var(--torch) inset;
+}
+.rank-row.is-clickable::after{
+  content:'→';flex-shrink:0;font-family:var(--font-mono);font-size:16px;
+  color:var(--iron-lit);transition:color .15s, transform .15s;
+}
+.rank-row.is-clickable:hover::after,
+.rank-row.is-clickable:focus-visible::after{
+  color:var(--torch);transform:translateX(2px);
+}
+
 /* ═══════════════════════════════════════════════
    CONFIDENCE BADGES — how solid the sourcing is.
    One per page (right after the hero), plus extra
@@ -541,6 +563,70 @@ body::after{
 .page-hero.maps,    .wip-panel.maps    {--tier: var(--r-common);}
 .page-hero.perks,   .wip-panel.perks  {--tier: var(--r-epic);}
 
+/* ═══════════════════════════════════════════════
+   RANK MODAL — the popup opened by clicking a class
+   in a "show all 10" ranking list. Built once per page
+   by rank-modal.js and reused for every row.
+   ═══════════════════════════════════════════════ */
+.rank-modal{
+  border:none;padding:0;background:transparent;max-width:520px;width:calc(100% - 48px);
+  color:var(--parchment);
+}
+.rank-modal::backdrop{
+  background:rgba(6,4,2,.75);backdrop-filter:blur(2px);
+}
+.rank-modal[open]{
+  animation:rankModalIn .18s ease forwards;
+}
+@keyframes rankModalIn{
+  from{opacity:0;transform:translateY(10px) scale(.98);}
+  to{opacity:1;transform:translateY(0) scale(1);}
+}
+.rank-modal-inner{
+  position:relative;
+  background:linear-gradient(180deg, var(--stone-850), var(--stone-800));
+  border:1px solid var(--iron);border-top:2px solid var(--tier, var(--r-uncommon));
+  padding:28px 26px 26px;
+}
+.rank-modal-close{
+  position:absolute;top:14px;right:14px;
+  width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+  background:transparent;border:1px solid var(--iron-lit);color:var(--parchment-d);
+  font-family:var(--font-mono);font-size:16px;line-height:1;cursor:pointer;
+  transition:color .15s, border-color .15s;
+}
+.rank-modal-close:hover,
+.rank-modal-close:focus-visible{color:var(--torch);border-color:var(--torch);outline:none;}
+.rank-modal-header{
+  display:flex;align-items:center;gap:16px;margin-bottom:16px;padding-right:34px;
+}
+.rank-modal-thumb{
+  width:auto;height:76px;object-fit:contain;flex-shrink:0;
+  filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));
+}
+.rank-modal-stat{
+  font-family:var(--font-mono);font-size:16px;letter-spacing:2px;color:var(--tier, var(--torch));
+  text-transform:uppercase;margin-bottom:4px;
+}
+.rank-modal-name{
+  font-family:var(--font-display);font-weight:700;font-size:20px;letter-spacing:2px;color:var(--parchment);
+  margin-bottom:4px;
+}
+.rank-modal-value{
+  font-family:var(--font-mono);font-size:16px;color:var(--parchment-d);
+}
+.rank-modal-body{
+  font-size:16px;line-height:1.6;color:var(--parchment-d);margin-bottom:20px;
+}
+.rank-modal-link{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:16px;letter-spacing:1px;
+  color:var(--parchment-d);border:1px solid var(--iron-lit);padding:9px 16px;
+  text-decoration:none;transition:color .15s, border-color .15s;
+}
+.rank-modal-link:hover,
+.rank-modal-link:focus-visible{color:var(--torch);border-color:var(--torch);outline:none;}
+
 @media(max-width:860px){
   .item-grid{grid-template-columns:repeat(2,1fr);}
   .class-grid{grid-template-columns:1fr;}
@@ -561,6 +647,9 @@ body::after{
   .build-card{padding:26px 20px;}
   .bar-row{flex-direction:column;align-items:stretch;gap:6px;}
   .bar-row .bar-label{width:auto;text-align:left;}
+  .rank-modal{width:calc(100% - 28px);}
+  .rank-modal-inner{padding:22px 18px 20px;}
+  .rank-modal-thumb{height:60px;}
 }
 @media(prefers-reduced-motion: reduce){
   *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
