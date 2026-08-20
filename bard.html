@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bard // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="9" cy="16" r="5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M12 12 19 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M17 3l3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M7 14v4M9 13v6M11 14v4" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>BARD<em>The Magical Minstrel</em></h1>
+        <p class="lede">Tied for the highest Dexterity in the game, tied for near the top of Knowledge too — this isn't a joke pick. Songs buff your party, wreck the other one, and if you built for it, the lute doubles as a weapon.</p>
+      </div>
+      <div class="hero-art" data-class="Bard" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks and skills are exact quoted numbers straight from the wiki. Only 5 songs out of a larger repertoire came back with precise numbers, so every build below draws only from those verified 5 rather than the full song list. The melee build was revised mid-research after a community source confirmed Rapier + Superior Dexterity as the actually-validated combat approach, rather than the more speculative "swing your instrument" perk we were initially considering.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base kit runs on Dexterity and Knowledge, tied for the top of the roster in both. Songs cost Memory to keep active — the same Memory Capacity system covered on the Knowledge page — and every build here is really a question of which songs you queue and what you carry while they're playing.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Queue songs from behind your frontline or around a corner — you want the performance to finish before anyone closes the distance on you.</li>
+          <li>Pre-buff before a fight starts, then reposition and refresh mid-engagement. Standing still through the whole fight isn't the plan.</li>
+          <li><strong>Superior Dexterity</strong> matters even outside a combat build — swapping fast enough between instrument and weapon to actually defend yourself is a real skill issue on this class.</li>
+          <li><strong>Reinforced Instruments</strong> (bonus power attacking with the instrument itself, not a real weapon) is wiki-confirmed and real — niche, but it exists if you want the full bit.</li>
+          <li>Check the <a href="knowledge.html">Knowledge</a> and <a href="resourcefulness.html">Resourcefulness</a> pages for how Memory Capacity and song duration actually scale — both are core to this class specifically.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> the only real party-wide buff-and-debuff toolkit in the game, tied for highest Dexterity, a genuine melee option if built for it, most flexible utility kit on the roster.</li>
+          <li><strong>Weak:</strong> channeled songs require standing still to finish — a real vulnerability window. Will sits near the bottom of the class list, so hybrid magic damage isn't really on the table.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: SUPPORT / BUFFER ═══════════ -->
+  <div class="build-card">
+    <h3>THE SUPPORT</h3>
+    <p class="build-desc">The default read on the class, and the one most parties actually want — maximize buff uptime and potency, keep the party topped up on stats and power, and let everyone else do the fighting.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Resourcefulness<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Instrument:</strong> Lute (Woodsman)</li>
+          <li><strong>Sidearm:</strong> Short Sword (Weaponsmith) — emergency only</li>
+          <li><strong>Armor:</strong> light-medium (Leathersmith) — nothing that fights the interaction/cast speed this build leans on</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>War Song</strong> — a completed song grants allies within 6m +3 weapon damage for 6s</li>
+          <li><strong>Story Teller</strong> — party within 6m gains +5 Will, +3 Knowledge</li>
+          <li><strong>Fermata</strong> — self-buffs from your own songs last 1.5x longer</li>
+          <li><strong>Charismatic Performance</strong> — upgrades a "good" performance into a "perfect" one</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Encore</strong> — next song completes automatically and resets nearby buff durations</li>
+          <li><strong>Music Memory</strong> — +5 sheet music storage</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: DEBUFF / CONTROL ═══════════ -->
+  <div class="build-card">
+    <h3>THE DEBUFF &amp; CONTROL</h3>
+    <p class="build-desc">Same instrument, opposite target — instead of making your party stronger, this build makes the enemy party weaker. Silences casters, strips power and armor off whoever you're aimed at, and uses invisibility to control when a fight actually starts.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Instrument:</strong> Drum (Woodsman)</li>
+          <li><strong>Sidearm:</strong> Castillon Dagger (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light-medium (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Melodic Protection</strong> — while playing, +25% physical and +25% magical damage reduction</li>
+          <li><strong>Lore Mastery</strong> — +30% regular interaction speed, Knowledge increased by 50% of Resourcefulness</li>
+          <li><strong>Dancing Feet</strong> — +10 move speed while holding an instrument</li>
+          <li><strong>Charismatic Performance</strong> — upgrades a "good" performance into a "perfect" one</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Dissonance</strong> — silence hostile targets within 6m for 2s, blocking their spellcasting</li>
+          <li><strong>Party Maker</strong> — remove and become immune to drunken effects for 15s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: THE COMBAT BARD ═══════════ -->
+  <div class="build-card">
+    <h3>THE COMBAT BARD</h3>
+    <p class="build-desc">The build that surprises people — Bard's Dexterity is tied for the best in the game, and a rapier in hand turns "support class" into a real threat. Still queues songs when it's safe to, but doesn't need to hide behind the frontline to be useful.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Dexterity<span class="rank">Primary</span></span>
+      <span class="stat-pill">Strength<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Rapier (Weaponsmith) — one of the strongest one-handed weapons in the game, and Bard's signature</li>
+          <li><strong>Off-hand:</strong> Buckler (Weaponsmith)</li>
+          <li><strong>Instrument:</strong> Flute (Woodsman) — swapped in between engagements</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Rapier Mastery</strong> — +3 weapon damage, +5% action speed with a rapier equipped</li>
+          <li><strong>Superior Dexterity</strong> — +50% item equip speed — the perk that makes swapping instrument/weapon actually work</li>
+          <li><strong>War Song</strong> — a completed song grants allies within 6m +3 weapon damage for 6s</li>
+          <li><strong>Charismatic Performance</strong> — upgrades a "good" performance into a "perfect" one</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Encore</strong> — next song completes automatically; also grants a temporary Manual Dexterity boost</li>
+          <li><strong>Dissonance</strong> — silence a threatening caster within 6m for 2s before you close in</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Bard" target="_blank" rel="noopener">Bard page</a> and current community build guides. Perks, skills, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

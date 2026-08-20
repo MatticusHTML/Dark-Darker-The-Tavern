@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cleric // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M6 9h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>CLERIC<em>A Guardian Angel</em></h1>
+        <p class="lede">Second-highest Will in the game, a real slice of the top Knowledge tier, and the only class with an actual dedicated healing kit. The one class that gets to decide mid-run whether it's here to heal, hit, or both.</p>
+      </div>
+      <div class="hero-art" data-class="Cleric" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks, skills, and spells are exact quoted numbers straight from the wiki — the densest kit researched so far (19 perks, 8 skills, a full spell list). A community source independently named "support healer" and "battle cleric" as real archetypes and specifically confirmed Smite + Divine Protection as a top combo, matching our builds below almost exactly. Our middle build (divine damage / undead-focused) is a real combination of wiki-sourced perks but wasn't named the same way by that source — our own synthesis, flagged as such.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base kit leans hard into Will and Knowledge, with everything else sitting in the middle of the pack. That's the whole class in one sentence: built to cast, not to brawl straight-up — but with enough flexibility in the perk list to genuinely fight if the build leans that way.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Don't play purely passive — an overly cautious Cleric contributes far less than one willing to actually use Smite or Judgement to threaten damage.</li>
+          <li><strong>Holy Light</strong> is dual-purpose: heals players or deals real divine damage to undead. Worth having memorized regardless of build.</li>
+          <li>Divine-damage perks specifically interact with undead enemies — know which dungeon monsters actually qualify before committing perk slots to it.</li>
+          <li><strong>Over Healing</strong> turns excess healing into temporary bonus health — a heal that slightly overshoots isn't wasted the way it looks.</li>
+          <li><strong>Resurrection</strong> is a full 20-second channel at -99% max health on revival — a real commitment, not a quick save. <strong>Divine Echo</strong> swaps it for a group-wide Miracle revive instead, worth considering on a dedicated support build.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> second-highest Will in the game, a share of the top Knowledge tier, the only class with a real dedicated healing spell kit, genuine flexibility between healer, damage, and melee within one class.</li>
+          <li><strong>Weak:</strong> middling Strength and Agility mean it's not built to out-fight a dedicated melee class straight-up; healing spells compete with offense for the same limited spell memory.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: PURE HEALER ═══════════ -->
+  <div class="build-card">
+    <h3>THE PURE HEALER</h3>
+    <p class="build-desc">The build a party actually wants standing behind them — maximize healing output and efficiency, keep everyone topped up, and let the rest of the team do the fighting this build was never meant to win alone.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Knowledge<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Flanged Mace (Weaponsmith) — the wiki's own preferred starting option</li>
+          <li><strong>Off-hand:</strong> Round Shield (Weaponsmith)</li>
+          <li><strong>Armor:</strong> full set (Armourer) — this build isn't dodging much, might as well wear the weight</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Advanced Healer</strong> — +5 outgoing magical healing</li>
+          <li><strong>Kindness</strong> — heal yourself for 30% of any spell healing you cast on someone else</li>
+          <li><strong>Over Healing</strong> — excess healing becomes bonus health, up to 20% max health</li>
+          <li><strong>Pain Offering</strong> — when you take damage, allies within 6m heal for 30% of it</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Confession</strong> — removes poison/curse within 5m, heals 5 per effect cleansed</li>
+          <li><strong>Divine Protection</strong> — +30% physical damage reduction for 6s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: DIVINE DAMAGE ═══════════ -->
+  <div class="build-card">
+    <h3>THE DIVINE DAMAGE</h3>
+    <p class="build-desc">Same faith, pointed the other direction — this build spends its spell slots on damage instead of healing, and gets meaningfully stronger against the dungeon's undead specifically. Less "party support," more "the caster that actually threatens a kill."</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Resourcefulness<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Mace (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Round Shield (Weaponsmith)</li>
+          <li><strong>Armor:</strong> medium-heavy set (Armourer)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Faithfulness</strong> — +15% Divine Power Bonus; successful divine hits slow the target 15% for 1s</li>
+          <li><strong>Sacred Flame</strong> — divine attacks stack a debuff; 3 stacks detonate for 10 divine damage</li>
+          <li><strong>Heretics Brand</strong> — divine damage cuts target's spell casting speed 30%, blocks stealth for 2s</li>
+          <li><strong>Undead Slaying</strong> — +20% damage specifically against undead</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Judgement</strong> — 25 divine damage in a 5m radius, -30% move speed for 2s</li>
+          <li><strong>Holy Purification</strong> — 100 divine damage to undead within 7.5m</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: BATTLE CLERIC ═══════════ -->
+  <div class="build-card">
+    <h3>THE BATTLE CLERIC</h3>
+    <p class="build-desc">The build a community source specifically flagged as a top combo — Smite paired with Divine Protection, built to trade hits in melee while still carrying enough of the healing kit to patch itself up. Front line, not back line.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Strength<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Flanged Mace (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Round Shield (Weaponsmith)</li>
+          <li><strong>Armor:</strong> full plate where affordable (Armourer)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Blunt Weapon Mastery</strong> — +10% Physical Power Bonus while using a mace</li>
+          <li><strong>Blood Tithe</strong> — +2 magical base healing for every 10% health lost</li>
+          <li><strong>Stigmata</strong> — trade 3 health per 5s and -5% damage reduction for +15% spell casting speed</li>
+          <li><strong>Perseverance</strong> — flat 2 physical / 2 magical damage reduction on every hit taken</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Smite</strong> — 12s window adding 5 divine damage to every melee hit</li>
+          <li><strong>Divine Protection</strong> — +30% physical damage reduction for 6s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Cleric" target="_blank" rel="noopener">Cleric page</a> and current community build guides. Perks, skills, spells, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

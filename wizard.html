@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wizard // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 19 16 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="18" cy="6" r="2.3" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M18 1.5v1.4M18 9.1v1.4M13.5 6h1.4M21.1 6h1.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>WIZARD<em>The Caster Extraordinaire</em></h1>
+        <p class="lede">Highest Knowledge in the game, by a wide margin over anyone else. Also the lowest Strength in the game, and close to the lowest Vigor. The whole class in one sentence: the biggest spell list in the dungeon, attached to the body that can least afford to get hit.</p>
+      </div>
+      <div class="hero-art" data-class="Wizard" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks, skills, and spells are exact quoted numbers straight from the wiki. A community source independently confirmed Chain Lightning as the strongest overall damage option and Glass Cannon as one of the strongest offensive perks — both match our builds below. That same source was honest that Fireball, while real and popular, isn't actually the top damage pick despite being the flashier spell; we kept that nuance rather than oversell it.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base kit is the most lopsided on the roster — highest Knowledge in the game against the lowest Strength in the game. Every build below is really a question of which damage school you're leaning on, because the survivability answer is the same no matter what: there isn't much. This is the class the phrase "glass cannon" was written for.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Fireball's AoE is real, but it's easy to catch your own team in it. Chain Lightning is generally the stronger overall damage pick — and despite the tooltip's wording, it doesn't actually chain into allies.</li>
+          <li><strong>Glass Cannon</strong> is one of the strongest offensive perks in the game, but the -10% max health is real. Many players swap in <strong>Reactive Shield</strong> or <strong>Ice Shield</strong> specifically to cover the gap it opens.</li>
+          <li>Lowest Strength and near-lowest Vigor in the game — this class loses almost every fight that reaches melee range, full stop.</li>
+          <li><strong>Intense Focus</strong> drops your next cast time to 0.1s — functionally instant, and one of the strongest "get the hit off before they close the gap" tools in the kit.</li>
+          <li>Memory Capacity caps how many spells you can carry loaded at once — check the <a href="knowledge.html">Knowledge page</a> for exactly how that scales before building a spell list around it.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> highest Knowledge in the game by a wide margin, real damage variety across fire, lightning, and arcane schools, Glass Cannon gives the single biggest flat power spike of any perk on the class.</li>
+          <li><strong>Weak:</strong> lowest Strength in the game, near-lowest Vigor, thinnest realistic health pool once Glass Cannon is factored in, effectively no way to win a fight that reaches melee range.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: FIRE SPECIALIST ═══════════ -->
+  <div class="build-card">
+    <h3>THE FIRE SPECIALIST</h3>
+    <p class="build-desc">The flashier of the two elemental identities — big single-target hits, a real burn DoT, and enough AoE to punish anyone who groups up. Not the community's top damage pick overall, but a legitimate, satisfying playstyle in its own right.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Will<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Magic Staff (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith) — weight isn't the concern here, staying alive at all is</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Fire Mastery</strong> — +5% Fire Power Bonus, +2s effect duration, +2 base damage, applies a healing-reduction debuff</li>
+          <li><strong>Melt</strong> — -15% physical damage reduction, -5% projectile damage reduction on the target for 2s</li>
+          <li><strong>Staff Mastery</strong> — +2 buff magical damage as base damage with staff weapons</li>
+          <li><strong>Quick Chant</strong> — +15% spell casting speed</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Arcane Surge</strong> — +30% spell casting speed for 12s</li>
+          <li><strong>Intense Focus</strong> — next spell's cast time drops to 0.1s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: CHAIN LIGHTNING / ARCANE ═══════════ -->
+  <div class="build-card">
+    <h3>THE CHAIN LIGHTNING</h3>
+    <p class="build-desc">The build a community source specifically flagged as the strongest overall damage option — Chain Lightning bounces through multiple targets, and Static Charge's stacking bonus rewards staying in the fight rather than one-and-done casting.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Magic Staff (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Static Charge</strong> — +10% Lightning Power Bonus per stack, up to 3 stacks</li>
+          <li><strong>Arcane Mastery</strong> — +5% Arcane Power Bonus, Arcane spell cast time -0.5s</li>
+          <li><strong>Arcane Feedback</strong> — +3% spell casting speed, +3% Arcane Power per stack for 7s, up to 5 stacks</li>
+          <li><strong>Sage</strong> — +15% Knowledge Bonus</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Arcane Infusion</strong> — 3 arcane damage direct, plus 15 arcane damage in a 1.5m radius over 8s</li>
+          <li><strong>Arcane Surge</strong> — +30% spell casting speed for 12s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: GLASS CANNON ═══════════ -->
+  <div class="build-card">
+    <h3>THE GLASS CANNON</h3>
+    <p class="build-desc">The name isn't ironic — this build spends the class's already-thin health pool for the single biggest flat power spike available, then patches part of the gap back with a shield perk. Highest ceiling, least room for a mistake.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Vigor<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Spellbook (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith) — every bit of Vigor gear matters more here than usual</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Glass Cannon</strong> — -10% max health, +20 Magical Power</li>
+          <li><strong>Reactive Shield</strong> — 15 base shield for 3s, reactivates every 12s — the community-recommended cover for Glass Cannon's downside</li>
+          <li><strong>Focused Mind</strong> — while channeling, trade damage reduction for stacking Magical Power Bonus up to 3 times</li>
+          <li><strong>Quick Chant</strong> — +15% spell casting speed</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Intense Focus</strong> — next spell's cast time drops to 0.1s</li>
+          <li><strong>Meditation</strong> — recover spell cost rapidly over 24s, plus resting benefits</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Wizard" target="_blank" rel="noopener">Wizard page</a> and current community build guides. Perks, skills, spells, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

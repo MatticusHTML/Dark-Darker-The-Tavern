@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Druid // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 13c-3 0-5 2.5-5 5.5 0 1.4 1.6 2.5 3.4 2 1-.3 1.2-1 1.6-1 .4 0 .6.7 1.6 1 1.8.5 3.4-.6 3.4-2 0-3-2-5.5-5-5.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <circle cx="7" cy="10" r="1.6" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="12" cy="8" r="1.6" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="17" cy="10" r="1.6" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>DRUID<em>Nature's Protector</em></h1>
+        <p class="lede">The only class that gets to change the question mid-fight. Stay human and cast, become a bear and tank, become a panther and bleed something out — three completely different combat identities inside one character.</p>
+      </div>
+      <div class="hero-art" data-class="Druid" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">78% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks, spells, and shapeshifted-form mechanics are exact quoted numbers straight from the wiki — the most mechanically complex class researched so far. A community source independently named all three archetypes below (Bear, Panther, human/caster hybrid) and gave a specific 4-perk combo we folded into the melee builds. Bear and Panther end up sharing most of their perks, since both draw from the same small shapeshift-focused pool — the real differentiator is the form itself, not the perk list. We say that plainly below rather than force artificial distinctness.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base stats are solid but unremarkable in any one category — Will and Knowledge lead, everything else sits mid-pack. That's misleading on its own, because the real power isn't in the base sheet, it's in which of ten animal forms you shift into and when. Bear scales off Strength. Panther scales off Agility. The human form scales off Knowledge and Will like any other caster. Pick the form, and you've picked the build.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Bear and Panther aren't cosmetic choices — Bear's attacks scale off Strength, Panther's off Agility. Your stat priority decides which form actually hits hard.</li>
+          <li><strong>Shapeshift Mastery</strong> speeds up shifting and Wild Skill cooldowns but fully blocks Spirit spell use — a real either/or, not a small trade-off.</li>
+          <li>Rat form drops both damage reduction stats to -100% — it can barely fight at all, but the tiny hitbox and near-invisibility make it a real scouting or escape tool when a fight's already lost.</li>
+          <li><strong>Insect Predation</strong> (Chicken's heal) scales off Resourcefulness specifically, not Will or Knowledge — a build that never otherwise touches Resourcefulness gets little out of it.</li>
+          <li>Community consensus leans toward staying human more often than you'd expect — shift for a specific tactical window, not to live in animal form the whole fight.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> the only class with genuine mid-fight form-switching, a real healing kit as a caster, Bear form alone rivals a dedicated tank's damage reduction, more raw build variety than anyone else on the roster.</li>
+          <li><strong>Weak:</strong> several forms (Rat, Chicken) trade away most of their health just to exist, Shapeshift Mastery forces a hard choice between spells and shift speed, base stats are solid everywhere but exceptional nowhere without a clear form commitment.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: NATURE CASTER ═══════════ -->
+  <div class="build-card">
+    <h3>THE NATURE CASTER</h3>
+    <p class="build-desc">Stays human, leans on the actual spell kit — healing over time, armor buffs, and a summoned treant that fights on its own. The build that treats shapeshifting as an emergency option rather than the whole plan.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Knowledge<span class="rank">Primary</span></span>
+      <span class="stat-pill">Will<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Ceremonial Staff or Magic Staff (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Natural Healing</strong> — you and nearby allies heal 1 magical base healing every 3s within 6m</li>
+          <li><strong>Force of Nature</strong> — +5 Physical Power for 3s per healing tick landed on a damaged target</li>
+          <li><strong>Spirit Magic Mastery</strong> — +10 Magical Power when casting Spirit magic</li>
+          <li><strong>Sun and Moon</strong> — nearby allies gain +3 Vigor, +5 Magical Power within 6m</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Spell Memory</strong> — memorize spells for dungeon use (Restore, Barkskin Armor, Summon Treant)</li>
+          <li><strong>Shapeshift Memory</strong> — keeps a form or two available as an emergency option</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: BEAR TANK ═══════════ -->
+  <div class="build-card">
+    <h3>THE BEAR</h3>
+    <p class="build-desc">Full commitment — this build trades spellcasting away entirely for a form that hits like a wall and takes hits like one too. 50% damage reduction and 50% more max health while shifted, at the cost of a third of your action speed and a fifth of your move speed.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Strength<span class="rank">Primary</span></span>
+      <span class="stat-pill">Vigor<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Flanged Mace (Weaponsmith) — for the human-form window before and after shifting</li>
+          <li><strong>Armor:</strong> full set (Armourer) — the base stats still matter outside Bear form</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Enhanced Wildness</strong> — +5% Physical Power, +20 armor rating while shapeshifted</li>
+          <li><strong>Thorn Coat</strong> — return 5 true damage to anything that hits you</li>
+          <li><strong>Shapeshift Mastery</strong> — -25% shapeshift time, -25% Wild Skill cooldowns; blocks Spirit spells entirely</li>
+          <li><strong>Dreamwalk</strong> — +5 Magical Power and brief invulnerability, 12s cooldown</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Shapeshift Memory</strong> — unlocks Bear form access</li>
+          <li><strong>Wild Fury</strong> — Bear's Wild Skill: +20% physical and +20% magical damage reduction for 8s</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: PANTHER SKIRMISHER ═══════════ -->
+  <div class="build-card">
+    <h3>THE PANTHER</h3>
+    <p class="build-desc">The hit-and-run answer to Bear's full commitment — faster, squishier, and built around bleed stacks instead of raw trades. Deliberately skips Shapeshift Mastery to keep a spell or two in reach, trading some shift speed for real flexibility.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Agility<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Rondel Dagger (Weaponsmith) — for the human-form window</li>
+          <li><strong>Armor:</strong> light set (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Enhanced Wildness</strong> — +5% Physical Power, +20 armor rating while shapeshifted</li>
+          <li><strong>Dreamwalk</strong> — +5 Magical Power and brief invulnerability, 12s cooldown — a real escape tool mid-dive</li>
+          <li><strong>Spirit Bond</strong> — transfer 20% of a nearby ally's incoming damage to yourself, up to 20 per hit</li>
+          <li><strong>Thorn Coat</strong> — return 5 true damage to anything that hits you</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Shapeshift Memory</strong> — unlocks Panther form access</li>
+          <li><strong>Rush</strong> — Panther's Wild Skill: 6m dash into a 2s frenzy, mid-air attacks included</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Druid" target="_blank" rel="noopener">Druid page</a> and current community build guides. Perks, forms, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

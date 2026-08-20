@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warlock // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 4c2 6 2 10 0 16M18 4c-2 6-2 10 0 16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>WARLOCK<em>Master of the Dark Arts</em></h1>
+        <p class="lede">Third-highest Will in the game, and a kit built on the idea that power costs something. Curses that heal you back, a demon form you literally burn to wear, spells that trade your own life for someone else's.</p>
+      </div>
+      <div class="hero-art" data-class="Warlock" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">78% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks and skills are exact quoted numbers straight from the wiki. A community source independently confirmed the curse-healing and Demon Form mechanics, but gave Malice as +10% Will Bonus, directly conflicting with the wiki's own precise quote of +15% — we trust the wiki's exact figure. That same source blended the curse and life-drain identities into one generalist perk list rather than splitting them the way we do below; our two-build split is our own organization. Warlock's spell list wasn't part of our dataset, so builds below stick to perks and skills only.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">Base kit leans on Will hard, with everything else sitting in a reasonable middle. The theme running through nearly every perk is the same: this class pays for its power directly, in health, not just in mana or cooldowns. Every build below is really a question of what you're willing to spend and what you get back for it.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li><strong>Blood Pact</strong> costs 1% of your health every single second it's active — a real resource, not a free transformation. Know when to Unbind before it costs you the fight.</li>
+          <li><strong>Torture Mastery</strong> makes every curse heal you on each tick, but doubles the cost of every spell you cast — a real either/or against a build that just wants to spam spells cheaply.</li>
+          <li>A community source flags Torture Mastery, Vampirism, Malice, and Dark Reflection together as a strong generalist combo — worth trying if you'd rather blend the two builds below than commit to either extreme.</li>
+          <li><strong>Immortal Lament</strong> stops your own spell costs from taking you below 1 health — a real safety net for a class that pays for power directly.</li>
+          <li>A starting Memory pool of just 9 limits how many spells and curses you can carry loaded at once — plan a shorter, tighter list rather than a broad one.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> third-highest Will in the game, the only class with a genuine self-transformation combat form, real sustain through life-drain and curse-healing mechanics, flexible between tanky and pure-caster depending on perk choice.</li>
+          <li><strong>Weak:</strong> middling Strength, a tight Memory pool that limits spell variety, several of the class's best tools cost health directly rather than just cooldowns — a mistake compounds faster than on other casters.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: DEMON FORM BRAWLER ═══════════ -->
+  <div class="build-card">
+    <h3>THE DEMON FORM</h3>
+    <p class="build-desc">The build that turns a caster into something that can actually stand in melee — Blood Pact adds real health and resistance on top of what plate armor already provides, at the cost of a slow bleed you have to manage instead of ignore.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Vigor<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Longsword (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Heater Shield (Weaponsmith)</li>
+          <li><strong>Armor:</strong> plate where affordable (Armourer) — <strong>Demon Armor</strong> below is what unlocks this</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Demon Armor</strong> — unlocks plate armor; -10% spell casting speed</li>
+          <li><strong>Infernal Pledge</strong> — +10% damage reduction and +15% damage bonus against both undead and demon enemies</li>
+          <li><strong>Antimagic</strong> — +20% damage reduction against most magical damage types</li>
+          <li><strong>Malice</strong> — +15% Will Bonus</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Blood Pact</strong> — transform for +30 max health, +50 armor, +50 magic resistance; costs 1% health/sec, deals fire damage around you</li>
+          <li><strong>Phantomize</strong> — untargetable for 4s, +5% move speed, at -50% magical damage reduction</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: CURSE CASTER ═══════════ -->
+  <div class="build-card">
+    <h3>THE CURSE CASTER</h3>
+    <p class="build-desc">Less about a single big hit, more about a target that's already losing before the fight really starts — extended curse durations, damage-over-time that heals you back, and a channel that stacks real power at the cost of your own health bar.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Knowledge<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Magic Staff (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Curse Mastery</strong> — extends curse durations across the board (Curse of Pain, Curse of Weakness, Power of Sacrifice)</li>
+          <li><strong>Torture Mastery</strong> — curses heal you on every damage tick; all spells cost double</li>
+          <li><strong>Dark Enhancement</strong> — +20% Dark Power Bonus</li>
+          <li><strong>Malice</strong> — +15% Will Bonus</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Blow of Corruption</strong> — 12 evil damage, -80% incoming physical and magical healing on the target for 12s</li>
+          <li><strong>Dark Offering</strong> — channel up to 10s, trading healing for stacking power (up to 10 stacks, lasting 60s)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: VAMPIRIC LIFE-DRAIN ═══════════ -->
+  <div class="build-card">
+    <h3>THE VAMPIRIC LIFE-DRAIN</h3>
+    <p class="build-desc">The build that turns every exchange into fuel — heal off your own outgoing magic, punish anyone who hits you in melee, and use a safety net that means casting spells can't actually kill you outright.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Will<span class="rank">Primary</span></span>
+      <span class="stat-pill">Resourcefulness<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Weapon:</strong> Kris Dagger (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Crystal Ball (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light-medium (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Vampirism</strong> — +20% Outgoing Magical Healing Mod</li>
+          <li><strong>Shadow Touch</strong> — 1 true damage plus 2 magical healing back to you on hit</li>
+          <li><strong>Dark Reflection</strong> — reflect 15 dark damage to melee attackers, 15s cooldown</li>
+          <li><strong>Immortal Lament</strong> — casting spells can't take you below 1 health; +100% outgoing healing for 5s after, 10s cooldown</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Exploitation Strike</strong> — 20 evil damage over 2s, heals you 10% of the target's max health (capped at 20)</li>
+          <li><strong>Dark Offering</strong> — channel up to 10s, trading healing for stacking power (up to 10 stacks, lasting 60s)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Warlock" target="_blank" rel="noopener">Warlock page</a> and current community build guides. Perks, skills, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rogue // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero classes">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M9 6h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M10 14h4l-2 7-2-7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M12 3l-2 3M12 3l2 3" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+          <span class="tier-tag">Rare</span>
+        </div>
+        <h1>ROGUE<em>The Sly Assassin</em></h1>
+        <p class="lede">Highest Agility in the game. Highest Resourcefulness in the game. Tied for the highest Dexterity. Also the lowest Vigor in the game, by a wide margin — every fight is on Rogue's terms, or it's already lost.</p>
+      </div>
+      <div class="hero-art" data-class="Rogue" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-high">
+    <span class="conf-pct">80% CONFIDENT</span>
+    <span class="conf-why"><strong>Why:</strong> perks and skills are exact quoted numbers straight from the wiki. The Stealth build's "one-shot potential" and Poisoned Weapon's strength were both independently confirmed by a community guide, which also improved Build 2 with a rapier-plus-dagger combo we hadn't planned. That same source claimed Dagger Mastery gives +5% Physical Power Bonus, directly conflicting with the wiki's own precise quote of +15% — we trust the wiki's exact figure here.</span>
+  </div>
+
+  <!-- ═══════════ OVERVIEW ═══════════ -->
+  <div class="build-card">
+    <h3>OVERVIEW</h3>
+    <p class="build-desc">The most extreme stat spread on the roster, in both directions — best-in-game Agility and Resourcefulness, tied-best Dexterity, and dead last in Vigor. This is a class built entirely around not getting hit: reposition, strike from an angle nobody's watching, and be gone before it becomes a fair fight.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>TIPS &amp; TRICKS</h4>
+        <ul>
+          <li>Attack from behind — within 120° of the target's back — for the <strong>Back Attack</strong> bonus. Positioning is worth more than raw stats on this class.</li>
+          <li><strong>Poisoned Weapon</strong> stacks up to 5 times. Gear with bonus magic damage scales it directly — worth prioritizing if you're leaning into it.</li>
+          <li><strong>Hide</strong> breaks on almost any action — moving fast, attacking, even bumping into someone reveals you early. Plan the opener before you vanish, not after.</li>
+          <li>Lowest health pool on the roster by a real margin. A single good hit from most classes can end the run — there's no room to walk back a bad engagement.</li>
+          <li>Rapier main-hand with a dagger off-hand is a genuine, community-favored combo — extends effective range without losing dagger-specific perk synergy on the off-hand.</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>CLASS STRENGTHS &amp; WEAKNESSES</h4>
+        <ul>
+          <li><strong>Strong:</strong> best Agility and Resourcefulness in the game, tied for best Dexterity, the strongest positional damage bonus of any class, a real poison/DoT identity nobody else has.</li>
+          <li><strong>Weak:</strong> lowest Vigor in the game, thinnest health pool on the roster, almost no way to win a fight that isn't already on Rogue's own terms.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>PLAYSTYLES</h2>
+    <span>3 BUILDS</span>
+  </div>
+
+  <!-- ═══════════ BUILD 1: STEALTH ASSASSIN ═══════════ -->
+  <div class="build-card">
+    <h3>THE STEALTH ASSASSIN</h3>
+    <p class="build-desc">The build the class is known for — vanish, reposition behind the target, and open with a hit that's already most of the fight. Real one-shot potential against squishier targets, but it lives and dies on that first strike landing clean.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Agility<span class="rank">Primary</span></span>
+      <span class="stat-pill">Dexterity<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Main-hand:</strong> Kris Dagger (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Stiletto Dagger (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light set (Leathersmith) — weight kills this build's whole plan</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Ambush</strong> — +10% move speed for 3s leaving Hide; ends on a successful melee hit</li>
+          <li><strong>Back Attack</strong> — +30% Physical Power Bonus attacking from behind</li>
+          <li><strong>Veil of Shadows</strong> — below 30% health, stealth for 6s with +10% move speed</li>
+          <li><strong>Creep</strong> — +10% move speed crouching; halves monster detection radius</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Hide</strong> — invisible for 8s, 2 charges; revealed by actions or bumps</li>
+          <li><strong>Shadowstep</strong> — next dagger hit teleports you behind the target</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 2: DAGGER DUELIST ═══════════ -->
+  <div class="build-card">
+    <h3>THE DAGGER DUELIST</h3>
+    <p class="build-desc">Trades the vanish-and-strike plan for a build that can actually hold its own in a straight fight — rapier for reach, dagger off-hand to keep the dagger-specific perks online, and enough action speed to win the exchange before Rogue's thin health pool becomes the deciding factor.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Dexterity<span class="rank">Primary</span></span>
+      <span class="stat-pill">Agility<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Main-hand:</strong> Rapier (Weaponsmith) — extends effective range past a pure dagger build</li>
+          <li><strong>Off-hand:</strong> Stiletto Dagger (Weaponsmith)</li>
+          <li><strong>Armor:</strong> light-medium (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Dagger Mastery</strong> — +15% Physical Power Bonus, +1 true damage with daggers (off-hand qualifies)</li>
+          <li><strong>Thrust</strong> — +15% armor penetration with daggers</li>
+          <li><strong>Trickster</strong> — +30% action speed, +10% move speed with throwing weapons; +50% item swap speed</li>
+          <li><strong>Back Attack</strong> — +30% Physical Power Bonus attacking from behind</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Sneak Attack</strong> — +15 base damage on the next melee hit; +10 more if the target isn't already in combat</li>
+          <li><strong>Rupture</strong> — next hit bleeds for 15 base damage over 5s, stacks up to 5 times</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ BUILD 3: POISON SKIRMISHER ═══════════ -->
+  <div class="build-card">
+    <h3>THE POISON SKIRMISHER</h3>
+    <p class="build-desc">Less about one big hit, more about a target that's already losing before they know it. Poison stacks, armor-stripping marks, and caltrops to control the ground — this build wins by attrition and terrain, not a clean backstab.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Resourcefulness<span class="rank">Primary</span></span>
+      <span class="stat-pill">Agility<span class="rank">Secondary</span></span>
+    </div>
+    <div class="build-grid">
+      <div class="build-block">
+        <h4>SQUIRE LOADOUT</h4>
+        <ul>
+          <li><strong>Main-hand:</strong> Rondel Dagger (Weaponsmith)</li>
+          <li><strong>Off-hand:</strong> Hand Crossbow (Weaponsmith) — ranged utility alongside the poison stacking</li>
+          <li><strong>Armor:</strong> light set (Leathersmith)</li>
+          <li>Bandages, healing potion</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>4 PERKS</h4>
+        <ul>
+          <li><strong>Poisoned Weapon</strong> — a successful hit poisons for 4 magic damage over 4s, stacks up to 5 times, plus a healing-received penalty</li>
+          <li><strong>Lethal Mark</strong> — a throwing knife hit inflicts -30% Physical Damage Reduction for 8s</li>
+          <li><strong>Creep</strong> — +10% move speed crouching; halves monster detection radius</li>
+          <li><strong>Wall Ride</strong> — climb walls for 10 steps with a wall-kick jump</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>2 ABILITIES</h4>
+        <ul>
+          <li><strong>Caltrops</strong> — ground trap dealing 10 base damage and a 50% move speed slow within 1.5m, 3 charges</li>
+          <li><strong>Smoke Pot</strong> — 8s smoke screen covering 6m, with a mild slow inside it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">Sourced from the wiki's <a href="https://darkanddarker.wiki.spellsandguns.com/Rogue" target="_blank" rel="noopener">Rogue page</a> and current community build guides. Perks, skills, and squire gear all get rebalanced with patches — if a pick here feels off, the wiki link above is the fastest way to check what changed.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
