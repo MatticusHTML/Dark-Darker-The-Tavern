@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thistlegold &amp; LizHippy // The Tavern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="torchlight"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="crest" href="index.html">
+      <svg class="crest-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2L4 8v8c0 8 5 12.5 12 14 7-1.5 12-6 12-14V8L16 2Z" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 9v9M12 13h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="crest-text">DARK AND DARKER<small>GUIDE &amp; ALMANAC</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">THE TAVERN</a>
+      <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" class="wiki-link" target="_blank" rel="noopener">WIKI ↗</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ═══════════ PAGE HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="page-hero t-legendary">
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 8l3 8h10l3-8-5 3-3-5-3 5-5-3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M7 19h10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="tier-tag">Personal Build</span>
+        </div>
+        <h1>THISTLEGOLD<em>King of a Hoard Nobody Wants</em></h1>
+        <p class="lede">Nobody crowned him. He did that himself, on a pile he dug out of a ruin nobody else wanted, and he's never once taken it off. Still thistle underneath — stubborn, low, impossible to uproot. He just took the coins from everyone who ever tried.</p>
+      </div>
+      <div class="hero-art" data-class="Druid" aria-hidden="true">
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="confidence-badge conf-med">
+    <span class="conf-pct">WORK IN PROGRESS</span>
+    <span class="conf-why"><strong>Why this page exists:</strong> not wiki-sourced — this is a running character build put together with the Tavern's help, updated as decisions get locked in. Tracks two Druids side by side: <strong>Thistlegold</strong> (Golden Goblin, built for the bit) and <strong>LizHippy</strong> (Lizardmen, the practical benchmark he gets measured against). Treat the build log below as the source of truth, not the wiki link in the footer.</span>
+  </div>
+
+  <!-- ═══════════ THE LEGEND ═══════════ -->
+  <div class="build-card t-legendary">
+    <h3>THE LEGEND</h3>
+    <p class="build-desc">Thistlegold wasn't always gold. Somewhere between a hundred looted crypts and a thousand hoarded coins, the greed stopped being a habit and became a shape — skin gone metal-bright, too dense now for a spear to open easily, too heavy to run fast. Nature didn't punish the transformation; it adopted it. Every form he wears since comes out the same burnished gold, because the curse runs under the skin, not on it. He doesn't spend the hoard. He doesn't share it. He sits in it, arms out, gold dripping off his fingers like it's still falling, and calls the wreckage around him a kingdom.</p>
+  </div>
+
+  <div class="section-heading">
+    <h2>THE BUILD</h2>
+    <span>DRUID · GOLDEN GOBLIN</span>
+  </div>
+
+  <!-- ═══════════ RACE / COSMETIC BASE ═══════════ -->
+  <div class="build-card t-legendary">
+    <h3>GOLDEN GOBLIN — RACE</h3>
+    <p class="build-desc">"A goblin who has become the embodiment of greed. After years of coveting gold and treasure, that desire has distorted its physical form, making its body shine like a golden treasure itself." Purchased from the Cosmetics shop — Character Race, 14 Redstone Shards, limited offer through the end of the season.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">+10% Headshot DMG Reduction</span>
+      <span class="stat-pill">+20 Luck</span>
+      <span class="stat-pill">-10 Move Speed</span>
+    </div>
+    <div class="build-grid" style="grid-template-columns:1fr;">
+      <div class="build-block">
+        <h4>WHAT -10 MOVE SPEED ACTUALLY MEANS</h4>
+        <ul>
+          <li>Move Speed is a rating, not a direct percentage — 3 rating points = 1% Move Speed, with everyone's baseline at 300 rating = 100% speed.</li>
+          <li>-10 rating works out to roughly <strong>-3.3% move speed</strong>. Real, but small on its own — it stacks with whatever else is slowing him down, like Bear form's own built-in penalty.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ CLASS DIRECTION ═══════════ -->
+  <div class="build-card t-legendary">
+    <h3>DRUID — CLASS</h3>
+    <p class="build-desc">Both Golden Bear and Golden Panther shapeshift skins are already owned, so whichever form gets picked, it comes out gilded to match the race skin. Form commitment is still open — see the build log below.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">Bear<span class="rank">Strength / Vigor</span></span>
+      <span class="stat-pill">Panther<span class="rank">Agility / Dexterity</span></span>
+      <span class="stat-pill">Undecided<span class="rank">Open Question</span></span>
+    </div>
+  </div>
+
+  <!-- ═══════════ COSMETICS OWNED ═══════════ -->
+  <div class="build-card t-legendary">
+    <h3>GOLD STANDARD — COSMETICS OWNED</h3>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr 1fr;">
+      <div class="build-block">
+        <h4>RACE</h4>
+        <ul><li>Golden Goblin</li></ul>
+      </div>
+      <div class="build-block">
+        <h4>SHAPESHIFT</h4>
+        <ul>
+          <li>Golden Bear</li>
+          <li>Golden Panther</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>WISHLIST</h4>
+        <ul><li>Golden Hoard nameplate — completes the set</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>SIDE BY SIDE</h2>
+    <span>GOBLIN VS LIZARD</span>
+  </div>
+
+  <!-- ═══════════ COMPARISON ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>GOLDEN GOBLIN VS LIZARDMEN</h3>
+    <p class="build-desc">Same class, two very different trade-offs. Lizardmen wins every combat stat outright — better headshot reduction, free Armor Rating, zero move speed cost. Golden Goblin's only counter is +20 Luck, and per <a href="luck.html">the Luck page</a>, Luck reshapes loot odds only — it doesn't protect you in a fight, and +20 is small next to real Luck sources (a single Unique enchant is +200). Thistlegold keeps the Goblin anyway, because the build is for the character, not just the numbers.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>GOLDEN GOBLIN — THISTLEGOLD</h4>
+        <ul>
+          <li><strong>+10%</strong> Headshot DMG Reduction</li>
+          <li><strong>+20</strong> Luck (loot odds only, not combat)</li>
+          <li><strong>-10</strong> Move Speed (~-3.3%, stacks with Bear form's own -20%)</li>
+          <li>No headgear restriction — bonus stays active no matter what hat is worn</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>LIZARDMEN — LIZHIPPY</h4>
+        <ul>
+          <li><strong>+15%</strong> Headshot DMG Reduction</li>
+          <li><strong>+20</strong> Armor Rating</li>
+          <li>No Move Speed penalty at all</li>
+          <li>Race bonus disabled entirely while any hat-type headgear is worn</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>LIZHIPPY</h2>
+    <span>LIZARDMEN · DRUID · THE BENCHMARK</span>
+  </div>
+
+  <!-- ═══════════ LIZHIPPY — RACE ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>LIZARDMEN — RACE</h3>
+    <p class="build-desc">"Guardians of the swamp's hidden wisdom, as skilled in scholarly arts as they are in the lethal dance of combat." The crew's long-running OG Druid — no lore write-up needed here, she's already established. This section tracks her as the practical reference point.</p>
+    <div class="stat-pills">
+      <span class="stat-pill">+20 Armor Rating</span>
+      <span class="stat-pill">+15% Headshot DMG Reduction</span>
+      <span class="stat-pill">Hat-locked<span class="rank">disables both above</span></span>
+    </div>
+  </div>
+
+  <!-- ═══════════ LIZHIPPY — REFERENCE SHEET ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>REFERENCE STAT SHEET</h3>
+    <p class="build-desc">Lv. 18 · 18 Fame. Current in-game numbers, hood unequipped (race bonus active), no weapon equipped in this snapshot. This is the spread Thistlegold's own build is modeled after.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>CORE STATS</h4>
+        <ul>
+          <li>Will <strong>18</strong> · Knowledge <strong>20</strong></li>
+          <li>Resourcefulness <strong>19</strong></li>
+          <li>Strength <strong>16</strong> · Vigor <strong>13</strong></li>
+          <li>Agility <strong>15</strong> · Dexterity <strong>12</strong></li>
+          <li>Health <strong>123/123</strong></li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>DEFENSIVE / UTILITY</h4>
+        <ul>
+          <li>Move Speed: <strong>297</strong> (99%, unarmed — ~257/86% with Spear, ~267/89% with Staff equipped)</li>
+          <li>Headshot DMG Reduction: <strong>15%</strong></li>
+          <li>Physical DMG Reduction: <strong>23.8%</strong> (152 Armor Rating)</li>
+          <li>Magical DMG Reduction: <strong>20.5%</strong> (75 Magic Resistance)</li>
+          <li>Spell Recovery Bonus: <strong>73%</strong> · Cooldown Reduction: <strong>11.2%</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ LIZHIPPY — PERKS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>PERKS</h3>
+    <p class="build-desc">Leans support over pure combat optimization — two of the four are passive auras that heal or buff the whole team, not just herself. Notably skips Shapeshift Mastery and Dreamwalk (the "standard" Bear picks), trading shift speed for always-on team utility.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>SELF &amp; TEAM SUSTAIN</h4>
+        <ul>
+          <li><strong>Natural Healing</strong> — recover yourself and nearby allies 1 (0.1) health every 3s</li>
+          <li><strong>Sun and Moon</strong> — nearby allies gain 3 Vigor and 5 Magical Power</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>BEAR SURVIVABILITY</h4>
+        <ul>
+          <li><strong>Enhanced Wildness</strong> — while in animal form, +5% physical damage bonus and +20 armor rating</li>
+          <li><strong>Thorn Coat</strong> — when melee attacked, return 5 true physical damage to the attacker</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ LIZHIPPY — SPELLS ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>SPELLS</h3>
+    <p class="build-desc">A genuinely tight combo, not a random pick list: Nature's Touch and Orb of Nature both apply the same buff to allies two different ways, and Dreamfire cashes it in — AoE damage to enemies and a heal to everyone currently carrying Nature's Touch, in the same cast.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="build-block">
+        <h4>HEALING</h4>
+        <ul>
+          <li><strong>Nature's Touch</strong> — target gains 15 additional recoverable health, healed 15 (0.25) over 12s; casts instantly, hits self if no target found</li>
+          <li><strong>Restore</strong> — restores all allies within 3m by 20 (0.25) health over 12s</li>
+        </ul>
+      </div>
+      <div class="build-block">
+        <h4>DAMAGE / UTILITY</h4>
+        <ul>
+          <li><strong>Dreamfire</strong> — 15 (1.0) spirit magical AoE damage; instantly heals caster and any Nature's Touch-affected allies for 10 (1.0) per target hit, 7m radius</li>
+          <li><strong>Orb of Nature</strong> — projectile: 15 (1.0) spirit magical damage on enemy contact, or applies Nature's Touch on ally contact</li>
+          <li><strong>Summon Treant</strong> — summons a treant to fight for 24s, stronger underwater</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ LIZHIPPY — ARMOR ═══════════ -->
+  <div class="build-card t-uncommon">
+    <h3>ARMOR</h3>
+    <p class="build-desc">No head slot filled — consistent with staying bare-headed for the Lizardmen race bonus. The 152 total Armor Rating checks out exactly: 55 + 11 + 25 + 41 from these four pieces, plus 20 free from the race.</p>
+    <div class="build-grid" style="grid-template-columns:1fr 1fr 1fr 1fr;">
+      <div class="build-block">
+        <h4>RITUAL ROBE (CHEST)</h4>
+        <ul><li>AR 55 · Move Speed -5</li><li>+1 Agility, +1 Resourcefulness</li></ul>
+      </div>
+      <div class="build-block">
+        <h4>RUNESTONE GLOVES (HANDS)</h4>
+        <ul><li>AR 11 · Magic Resist 15</li><li>+2 Strength</li></ul>
+      </div>
+      <div class="build-block">
+        <h4>DASHING BOOTS (FEET)</h4>
+        <ul><li>AR 25 · Magic Resist 18</li><li>+6 Move Speed, +2 Agility</li></ul>
+      </div>
+      <div class="build-block">
+        <h4>TRUNK HOSE (LEGS)</h4>
+        <ul><li>AR 41 · Move Speed -4</li><li>+2 Strength</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-heading">
+    <h2>BUILD LOG</h2>
+    <span>NEWEST FIRST</span>
+  </div>
+
+  <!-- ═══════════ BUILD LOG ═══════════ -->
+  <div class="build-card t-legendary">
+    <div class="build-grid" style="grid-template-columns:1fr;">
+      <div class="build-block">
+        <ul>
+          <li><strong>2026-08-23 (cont. 10)</strong> — Considered Elkwood Gloves (AR 12, +1 Dexterity, +1 Vigor, Common) as a swap for Runestone Gloves (AR 11, Magic Resist 15, +2 Strength). Verdict: <strong>keep Runestone.</strong> Elkwood technically delivers the Dexterity/Vigor bump suggested previously (Action Speed improves -2.5%→-1.5%), but it costs Strength dropping 16→14 — below the 15-point breakeven floor, flipping Physical Power Bonus from +1% to <strong>-2%</strong> (Bear damage goes from a small bonus to an active penalty). It also drops Magic Resistance 75→60, pulling Magical DMG Reduction from 20.5% to 16.8% with nothing to replace it. Even compensating with +1 Strength from stat allocation only gets Physical Power back to a wash (0%) while still eating the full Magic Resistance loss, for a 1-point Action Speed gain — not worth it. Runestone stays. <strong>Confirmed reverted in-game.</strong></li>
+          <li><strong>2026-08-23 (cont. 9)</strong> — Squire gear upgrade priority (current loadout is all squire/"Supplied" — free and reusable, vs. one-life loot found in-run): <strong>Staff is #1</strong>, it's Poor rarity, below the Common squire ceiling everything else already sits at — any Common+ staff/wand found or crafted is close to a guaranteed upgrade. Robe/Gloves/Hose have no clear order among them, all already at squire cap, grab whichever beats its numbers first. <strong>Hold onto Dashing Boots longer than the rest</strong> — the +6 Move Speed is rare and most gear taxes speed instead of paying it back. Spear's fine as-is, also at Common cap already. On the Agility-loss worry: confirmed safe to ignore — Move Speed from Agility caps at a flat +10% regardless of stacking, and Agility is only 25% of the Action Speed formula (Dexterity is 75%), so losing 2-3 Agility from a gear swap costs under 1 point of Action Speed Rating. The real speed lever is the weapon in hand (Spear's -40 dwarfs any Agility loss) — judge new gear by its own Move Speed number, not whether it happens to carry Agility.</li>
+          <li><strong>2026-08-23 (cont. 8)</strong> — Full LizHippy loadout snapshot recorded (Lv. 18, 18 Fame): stats shifted since the last check (Will 20→18, Vigor 14→13, Agility 14→15, Dexterity 13→12, Resourcefulness 18→19), full Perks/Spells/Armor sections added above. Assessment: the spell kit is a genuine combo, not a random pick list — Nature's Touch and Orb of Nature both apply the same ally buff two different ways, and Dreamfire cashes it in with AoE damage plus a heal to everyone carrying that buff. Perks trade Shapeshift Mastery/Dreamwalk for Natural Healing + Sun and Moon — intentional, since those are passive team-wide auras that fit the "heal teammates while out of the fight" goal better than pure combat optimization would. Gear confirms hatless (152 Armor Rating = 55+11+25+41 from the four pieces + 20 free from Lizardmen, exact match) and adds +4 Strength total (Runestone Gloves +2, Trunk Hose +2), reinforcing the buffer above the 15-point damage floor. One correction to earlier math: this stat-sheet snapshot had no weapon equipped, so its 297 (99%) Move Speed is best-case — expect ~257 (86%) with Spear or ~267 (89%) with Staff actually in hand.</li>
+          <li><strong>2026-08-23 (cont. 7)</strong> — Correction to the previous entry: Ceremonial Staff is Two-Handed, so it <em>cannot</em> pair with a Crystal Ball off-hand — that combo doesn't work as originally logged. Actual owned gear, cross-referenced against the character sheet's confirmed Primary/Secondary weapon slots: <strong>Spear as Primary</strong> (Weapon Damage 35, Move Speed -40/~-13.3%, Common) for trash-mob poking and general fights — the speed penalty never stacks with Bear's own -20%, since forms drop weapons entirely on shift, so Spear-in-human-form and Bear-form-penalty are mutually exclusive states. <strong>Ceremonial Staff as Secondary</strong> (Weapon Damage 26, Move Speed -30, +3 Magical Healing, Poor rarity) — swap to it specifically to cast heals on teammates; the flat Magical Healing stat helps directly. Staff is Poor-tier (weaker than Common), so a Common-or-better staff/wand would likely be a straight upgrade if one turns up. Net loadout: Spear for poke/clear, Staff-swap for healing, Bear for real fights — no overlap, penalties never compound.</li>
+          <li><strong>2026-08-23 (cont. 6)</strong> — Playstyle confirmed: Bear right-click as primary damage, Chicken (Insect Predation) for self-heal, Restore/human-form spells to heal teammates from range while out of the fight. <span style="text-decoration:line-through;opacity:.6;">Common Squire gear recommendation: Ceremonial Staff or Magic Staff + Crystal Ball off-hand (Weaponsmith) instead of a melee weapon</span> — superseded above, Staff is 2H and can't take an off-hand. <strong>Light armor</strong> (Leathersmith) still stands — Bear's 50% damage reduction comes from the form, not gear weight, so going light costs nothing in Bear form while improving cast/equip speed in the human healer window. Bandages + healing potion for self-sustain gaps. Open caveat: this loadout needs both Shapeshift Memory (Bear/Chicken access) AND Spell Memory (Restore) — both of the Druid's two total skill slots, no room left over. Needs an in-game check that Spell Memory is actually slotted.</li>
+          <li><strong>2026-08-23 (cont. 5)</strong> — Checked whether healing investment (Will) hurts Attack Power/Speed/Attack Frequency. Pulled real curve data: Strength→Physical Power and Will→Magic Power share the <em>identical</em> curve (-80% at 0, breakeven at 15, +50% at 100, +1%/point from 15-50) — a point in either buys equal value, so splitting between them isn't inefficient, it's just a shared budget. Only real risk: Strength dropping below 15 (currently 16, just 1 point of buffer). Bigger finding: Attack Frequency (Action Speed) is Agility×0.25 + Dexterity×0.75 — Dexterity does 75% of the work. LizHippy's current Agility 14/Dexterity 13 gives an Action Speed Rating of ~13.25, already <em>under</em> the breakeven-15 floor (matches her sheet's -1.8% Action Speed almost exactly). That penalty is a Dexterity shortfall, unrelated to Will/healing — if attack frequency needs fixing, Dexterity is the lever, not cutting healing investment. Move Speed stays Agility-only, capped +10%, untouched by any of this. Verdict: real healing support is affordable without gutting combat stats, as long as Strength doesn't slip under 15.</li>
+          <li><strong>2026-08-23 (cont. 4)</strong> — LizHippy verdict on the Darkgrove Hood specifically: net a downgrade. It's Common-tier/Supplied, so it doesn't clear the bar the Lizardmen race sets for free (+20 Armor Rating, +15% Headshot DMG Reduction) — the hood only wins on Armor Rating (25 vs 20) and two flat points (+1 Strength, +1 Will), while losing 4% headshot reduction and 2 Move Speed rating. Given how hard headshots hit in this game, that's not worth it. <strong>Default going forward: stay bare-headed.</strong> Only reconsider a hat if one clearly beats a combined +20 Armor Rating / +15% headshot reduction bar — until then no-hat is the stronger state for LizHippy, who may end up being the primary/serious build over Thistlegold.</li>
+          <li><strong>2026-08-23 (cont. 3)</strong> — Hat-suppression theory confirmed in-game: LizHippy unequipped the Darkgrove Hood (Armor Rating 25, 11% Headshot DMG Reduction, Move Speed -2, +1 Strength, +1 Will) and the Lizardmen race bonus activated immediately — Headshot DMG Reduction went 11% → 15% (exact match to the race card's stated number), Armor Rating dropped 156 → 151 (25 from the hat vs. 20 from the race), and Move Speed gained back +2 rating (294 → 296, 98% → 98.7%) since the hood's own penalty is gone. Net verdict: good swap — small Armor Rating/Strength/Will cost for real headshot survivability, given how hard headshots hit in this game. Confirms Golden Goblin has no equivalent trap: no headgear caveat on its card, so Thistlegold's race passives should just work regardless of hat.</li>
+          <li><strong>2026-08-23 (cont. 2)</strong> — Reference character identified: <strong>LizHippy</strong>, a long-running Lizardmen Druid whose stat sheet is the template this build mirrors. Lizardmen race gives +20 Armor Rating and +15% Headshot Damage Reduction, but only while no hat-type headgear is worn — wearing one zeroes the race bonus entirely. Contrast with Golden Goblin: no such headgear caveat on its card, so Thistlegold's race passives (+10% headshot reduction, +20 Luck, -10 move speed) should stay active regardless of hat choice — one less trade-off than LizHippy has to manage.</li>
+          <li><strong>2026-08-23 (cont.)</strong> — Priority forms locked: <strong>Bear</strong> (tank/attack window) + <strong>Chicken</strong> (Insect Predation quick heal, scales off Resourcefulness). Penguin (ranged Water Cannon, scales off Will) and Panther (bleed skirmisher, scales off Agility) stay as situational secondary tools, not stat priorities — Rat ruled out as a damage option (-95% max health, -100% damage reduction both types, it's an escape/scout tool only). Reference stat sheet pulled from an existing in-game Druid this build will mirror: Will 20 / Knowledge 20 / Resourcefulness 18 / Strength 16 / Vigor 14 / Agility 14 / Dexterity 13 — a caster-leaning spread that fits the Nature Caster archetype (human-form spells + Chicken heal) better than a Strength-stacked Bear build. Confirmed the Move Speed math against real data: base 294 rating = 98%, exact match on the 3-rating-per-1% conversion. Golden Goblin's -10 rating brings that to ~284/94.7% base, before Bear form's own -20% move speed penalty stacks on top — open question, stacking math unconfirmed, needs an in-game check with the skin equipped and shifted.</li>
+          <li><strong>2026-08-23</strong> — Name locked: Thistlegold. Race locked: Golden Goblin (+10% headshot DMG reduction, +20 Luck, -10 move speed). Class locked: Druid. Both Golden Bear and Golden Panther shapeshift skins confirmed owned. Lore and bio locked in.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="class-note">This is a personal build page for the crew's own goblin druid, not a wiki-sourced guide — it gets rewritten as decisions get made. For the actual Druid class breakdown, see <a href="druid.html">the Druid page</a>. Reference: <a href="https://darkanddarker.wiki.spellsandguns.com/Druid" target="_blank" rel="noopener">Druid — Dark and Darker Wiki</a>.</p>
+
+  <a class="btn-return" href="classes.html">← BACK TO THE ROSTER</a>
+  <div style="height:60px;"></div>
+
+</div><!-- /wrap -->
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+    <p>COMPILED FOR THE CREW · <span id="fYear"></span></p>
+    <p>REFERENCE: <a href="https://darkanddarker.wiki.spellsandguns.com/Dark_and_Darker_Wiki" target="_blank" rel="noopener">DARK AND DARKER WIKI ↗</a></p>
+  </div>
+</footer>
+
+<script src="class-portrait.js"></script>
+<script>
+document.getElementById('fYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
